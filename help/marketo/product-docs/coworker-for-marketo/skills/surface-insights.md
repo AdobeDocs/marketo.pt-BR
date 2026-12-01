@@ -4,7 +4,7 @@ title: Insights de superfície
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 93860bbe8ed1d8396c0d97692fe45609932cc060
+source-git-commit: 3b17378e0bddc10239dd9370ee0d6038312a4cd6
 workflow-type: tm+mt
 source-wordcount: '1250'
 ht-degree: 1%
@@ -142,9 +142,9 @@ Use esses prompts como ponto de partida. Substitua datas e nomes por valores rel
 - &quot;Mostrar custo por sucesso para programas de webinário.&quot;
 - &quot;Quais programas influenciaram mais o pipeline?&quot;
 
-### Banco de dados de clientes potenciais {#lead-database}
+### Banco de dados de pessoas/clientes potenciais {#database}
 
-- &quot;Resumir meu banco de dados de clientes potenciais: comercializável vs. recusa vs. inválido.&quot;
+- &quot;Resumir meu banco de dados: comercializável vs. recusa vs. inválido.&quot;
 - &quot;De onde vêm meus leads?&quot;
 - &quot;Quais fontes têm as piores taxas de e-mail inválidas?&quot;
 - &quot;Novos leads mensais nos últimos 12 meses.&quot;
