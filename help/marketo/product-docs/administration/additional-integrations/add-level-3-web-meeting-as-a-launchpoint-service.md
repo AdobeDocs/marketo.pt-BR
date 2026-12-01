@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '101'
 ht-degree: 2%
@@ -35,27 +35,23 @@ O Marketo gerencia sua inscrição e presença no [!DNL Level 3 Web Meeting].
 
 1. Em Meu Marketo, clique em **[!UICONTROL Administrador]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
-
 1. Clique em **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
 
 1. Selecione **[!UICONTROL Novo]** e depois **[!UICONTROL Novo serviço]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
 
 1. Insira um **[!UICONTROL Nome para Exibição]**. Em **[!UICONTROL Serviço]**, selecione **[!UICONTROL Reunião Web de Nível 3]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
 
 1. Insira seu **[!UICONTROL Número de Acesso]**, **[!UICONTROL Código de Acesso]** e **[!UICONTROL Senha]** e clique em **[!UICONTROL Criar]**.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-5.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
 
-Sua conta do [!DNL Level 3 Web Meeting] foi sincronizada com o Marketo!
-
-![](assets/add-level-three-web-meeting-as-a-launchpoint-service-6.png)
+Sua conta do [!DNL Level 3 Web Meeting] foi sincronizada com o Marketo.
 
 >[!MORELIKETHIS]
 >

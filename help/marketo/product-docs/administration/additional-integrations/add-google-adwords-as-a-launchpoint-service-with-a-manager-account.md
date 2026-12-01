@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '313'
 ht-degree: 2%
@@ -47,15 +47,13 @@ Saiba mais sobre o [recurso de importação de conversão offline do Google](htt
 
 1. Em Meu Marketo, clique em **[!UICONTROL Administrador]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
-
 1. Selecione **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
 
 1. Clique no menu suspenso **[!UICONTROL Novo]** e selecione **[!UICONTROL Novo serviço]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-3.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
 
 1. Insira um **[!UICONTROL Nome para Exibição]** e selecione **[!UICONTROL Google AdWords]**.
 

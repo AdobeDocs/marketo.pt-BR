@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 1%
@@ -39,23 +39,21 @@ O Marketo gerencia sua inscrição e presença no [!DNL GoToWebinar].
 
 1. Em Meu Marketo, clique em **[!UICONTROL Administrador]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-1.png)
-
 1. Clique em **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-2.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-1.png)
 
 1. Selecione **[!UICONTROL Novo]** e **[!UICONTROL Novo serviço]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-3.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-2.png)
 
 1. Insira um **[!UICONTROL Nome para Exibição]**. Em **[!UICONTROL Serviço]**, selecione **[!UICONTROL IrParaWebinário]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-4.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-3.png)
 
 1. Clique em **[!UICONTROL Logon no GoToWebinar]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-5.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-4.png)
 
    >[!NOTE]
    >
@@ -63,15 +61,11 @@ O Marketo gerencia sua inscrição e presença no [!DNL GoToWebinar].
 
 1. Na janela pop-up de Entrada do [!DNL GoToWebinar], digite seu email e senha do **[!UICONTROL GoToWebinar]** e clique em **[!UICONTROL Entrar]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-6.png)
-
 1. Após fechar a janela, clique em **[!UICONTROL Criar]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-7.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-5.png)
 
 1. Sua conta **[!UICONTROL GoToWebinar]** agora está sincronizada com o Marketo.
-
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-8.png)
 
 >[!CAUTION]
 >
