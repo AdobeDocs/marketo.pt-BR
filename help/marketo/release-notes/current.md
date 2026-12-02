@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # Notas de versão: novembro de 2026 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ Os recursos a seguir se enquadram no ciclo de lançamento padrão e começarão 
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Habilidade de observação</strong>: faça perguntas em linguagem simples para entender a atividade no seu ambiente do Marketo Engage (por exemplo, o que mudou o campo de uma pessoa, por que uma campanha agiu ou não, etc.).</td>
+   <td><strong>Habilidade do Surface Insights</strong>: faça perguntas em linguagem simples para entender seus dados do Marketo Engage. Explore relatórios e análises, investigue o uso de ativos e campanhas e muito mais.</td>
    <td>Lançado</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Capacidade de observação</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">Insights de superfície</a></td>
   </tr>
   <tr>
    <td> </td>
@@ -113,8 +113,8 @@ Os recursos a seguir se enquadram no ciclo de lançamento padrão e começarão 
 
 * **Descontinuação da interface clássica**: a interface do Marketo Engage agora tem uma aparência atualizada, incluindo menus, ícones e layout atualizados para oferecer uma experiência mais limpa e moderna. É apenas uma atualização visual; nenhuma funcionalidade ou fluxo de trabalho existente é alterado. Atualmente, você pode alternar entre as interfaces Clássica e atualizada usando um menu suspenso, mas a interface Clássica será removida até o final da versão de janeiro de 2027 (data exata a ser determinada em breve).
 
-* **Descontinuação da Captura de Imagens da Web**: para estar em conformidade com as práticas recomendadas modernas de segurança e privacidade, o recurso [Capturar Imagens da Web](https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} será descontinuado a partir da versão de novembro.
+* **Descontinuação da Captura de Imagens da Web**: para estar em conformidade com as práticas recomendadas modernas de segurança e privacidade, o recurso [Capturar Imagens da Web](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} será descontinuado a partir da versão de novembro.
 
 * **Restrições de Nome de API para Atributos de Atividade Personalizados**: Os Nomes de API para Atributos de Atividade Personalizados criados por meio da API ou da interface agora podem conter apenas caracteres alfanuméricos e sublinhados, e devem começar com um caractere alfanumérico.
 
-* **Limites de Tamanho de Lista Estática para Obter Atividades de Cliente Potencial e Obter Alterações de Cliente Potencial**: a partir de 30 de setembro de 2026, as chamadas para Obter Atividades de Cliente Potencial ou Obter Pontos de Extremidade de Alterações de Cliente Potencial que incluem o parâmetro `listId` começaram a falhar com um Código de Erro 1003 (indicando que a lista estática de destino tem muitos registros) se as listas de destino contiverem 10.000 ou mais clientes potenciais. Consulte o [Guia de Migração](https://experienceleague.adobe.com/pt-br/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"} para obter mais informações.
+* **Limites de Tamanho de Lista Estática para Obter Atividades de Cliente Potencial e Obter Alterações de Cliente Potencial**: a partir de 30 de setembro de 2026, as chamadas para Obter Atividades de Cliente Potencial ou Obter Pontos de Extremidade de Alterações de Cliente Potencial que incluem o parâmetro `listId` começaram a falhar com um Código de Erro 1003 (indicando que a lista estática de destino tem muitos registros) se as listas de destino contiverem 10.000 ou mais clientes potenciais. Consulte o [Guia de Migração](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"} para obter mais informações.
