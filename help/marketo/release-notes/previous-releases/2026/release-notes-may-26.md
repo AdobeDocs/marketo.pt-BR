@@ -11,7 +11,7 @@ feature_v2:
 subfeature_v2:
   - id: af97ce94-35fa-4fa9-b85a-46b752ac4028
     internal-label: Release information
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
 source-wordcount: '805'
 ht-degree: 14%
@@ -55,7 +55,7 @@ Os recursos a seguir se enquadram no ciclo de lançamento padrão e começarão 
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Email Designer - Conteúdo Condicional para Fragmentos de Email</strong>: <i>Paridade com o editor de email antigo</i>. O conteúdo condicional agora é compatível com Fragmentos.</td>
+   <td><strong>Email Designer - Conteúdo Condicional para Fragmentos de Email</strong>: <i>Paridade com o editor de email herdado</i>. O conteúdo condicional agora é compatível com Fragmentos.</td>
    <td>Lançado</td>
    <td>n/d</td>
   </tr>
@@ -130,7 +130,7 @@ Os recursos a seguir se enquadram no ciclo de lançamento padrão e começarão 
 
 No início deste ano, os campos relacionados que foram deixados para trás foram removidos do Marketo. Logo depois, as solicitações de API que referenciavam determinados campos de lead relacionados ao Social retornavam um erro &quot;campo não encontrado&quot;, causando interrupções. O serviço foi restaurado depois que os campos afetados foram disponibilizados novamente, para evitar mais interrupções, o Marketo desvinculou permanentemente os campos do Social da desativação de recursos do Social (e, como tal, estará disponível na conta do Marketo). Os usuários são incentivados a revisar consultas e integrações de API que fazem referência a campos relacionados ao Marketo Social e determinam se esses campos ainda são necessários para processos de negócios em andamento.
 
-* **Funcionalidade de mesclagem de APIs para campos booleanos**: o comportamento dos campos booleanos em uma mesclagem de APIs foi alterado na versão de março de 2026. Agora, um valor Falso é tratado corretamente como tendo um valor para esse campo. Somente um valor nulo é tratado como &quot;vazio&quot; ao avaliar campos conflitantes. Consulte [esta publicação da comunidade](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-27/api-merge-functionality-for-boolean-fields-251219?profile.language=pt&lang=pt){target="_blank"} para obter mais detalhes.
+* **Funcionalidade de mesclagem de APIs para campos booleanos**: o comportamento dos campos booleanos em uma mesclagem de APIs foi alterado na versão de março de 2026. Agora, um valor Falso é tratado corretamente como tendo um valor para esse campo. Somente um valor nulo é tratado como &quot;vazio&quot; ao avaliar campos conflitantes. Consulte [esta publicação da comunidade](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-27/api-merge-functionality-for-boolean-fields-251219?lang=pt){target="_blank"} para obter mais detalhes.
 
 * **Descontinuação do Parâmetro &#39;access_token&#39; da API**: o parâmetro de consulta `access_token` usado para autenticar chamadas da API REST do Marketo está sendo descontinuado e não estará disponível após 31 de agosto de 2026. Todas as integrações novas e já existentes devem autenticar chamadas da API REST usando o cabeçalho “Authorization”, [conforme descrito aqui](https://experienceleague.adobe.com/pt-br/docs/marketo-developer/marketo/rest/authentication){target="_blank"}.
 

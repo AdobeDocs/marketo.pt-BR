@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # Notas de versão: novembro de 2026 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Os recursos a seguir se enquadram no ciclo de lançamento padrão e começarão 
    <td><strong>Rastreamento de email no nível da pessoa</strong>: as Substituições de Rastreamento de email no nível da pessoa permitem controlar a abertura de emails e o rastreamento de cliques de uma pessoa individual; oferecendo suporte aos requisitos de consentimento e privacidade.</td>
    <td>Lançado</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">Rastreamento de email no nível da pessoa</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>Habilidade de observação</strong>: faça perguntas em linguagem simples para entender a atividade no seu ambiente do Marketo Engage (por exemplo, o que mudou o campo de uma pessoa, por que uma campanha agiu ou não, etc.).</td>
+   <td>Lançado</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Capacidade de observação</a></td>
   </tr>
   <tr>
    <td> </td>

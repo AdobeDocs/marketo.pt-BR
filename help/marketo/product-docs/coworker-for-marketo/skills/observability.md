@@ -4,14 +4,14 @@ title: Capacidade de observação
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 2529742d787a4cf42c21f983ee4ca3926b7fe5cf
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1160'
 ht-degree: 0%
 ---
 # Capacidade de observação {#observability}
 
-Faça perguntas em linguagem simples para entender a atividade em sua instância do Marketo, por exemplo, o que mudou o campo de uma pessoa, por que uma campanha agiu ou não, como alguém ingressou em uma lista, se um email foi entregue ou o que está programado para ser executado.
+Faça perguntas em linguagem simples para entender a atividade no seu ambiente do Marketo Engage, por exemplo, o que mudou o campo de uma pessoa, por que uma campanha agiu ou não, como alguém ingressou em uma lista, se um email foi entregue ou o que está programado para ser executado.
 
 ## Sobre a habilidade de observabilidade {#about-the-observability-skill}
 
