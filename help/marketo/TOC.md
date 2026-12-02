@@ -4,7 +4,7 @@ user-guide-title: Guia do Marketo
 user-guide-description: Documentação de produto do Marketo
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
 source-wordcount: '8954'
 ht-degree: 96%
@@ -492,14 +492,14 @@ ht-degree: 96%
     + Habilidades {#skills}
       + [Conhecimento do produto](product-docs/coworker-for-marketo/skills/product-knowledge.md)
       + [Agentes chamáveis](product-docs/coworker-for-marketo/skills/callable-agents.md)
-      + {hide-from-toc}[Insights de superfície](product-docs/coworker-for-marketo/skills/surface-insights.md)
+      + [Insights de superfície](product-docs/coworker-for-marketo/skills/surface-insights.md)
       + [Criar programas](product-docs/coworker-for-marketo/skills/build-programs.md)
       + [Planejar campanhas](product-docs/coworker-for-marketo/skills/plan-campaigns.md)
       + {hide-from-toc}[Clonar programa](product-docs/coworker-for-marketo/skills/clone-program.md)
       + [Investigar clientes em potencial](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [Importar clientes em potencial](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [Validar programas](product-docs/coworker-for-marketo/skills/validate-programs.md)
-      + [Capacidade de observação](product-docs/coworker-for-marketo/skills/observability.md)
+      + {hide-from-toc}[Capacidade de observação](product-docs/coworker-for-marketo/skills/observability.md)
     + [MARKETO MCP](https://experienceleague.adobe.com/pt-br/docs/marketo-developer/marketo/mcp-server)
   + Painel do CX Enterprise Coworker {#coworker-panel}
     + {hide-from-toc}[Visão geral](product-docs/coworker-panel/overview.md)
@@ -1409,7 +1409,7 @@ ht-degree: 96%
         + Usar a janela Compor {#using-the-compose-window}
           + [Adicionar um anexo ou conteúdo rastreável ao seu email](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/add-an-attachment-or-trackable-content-to-your-email.md)
           + [Opções de envio de email em massa](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/bulk-emailing-options.md)
-          + {hide-from-toc}[Compondo Emails em Massa com Selecionar e Enviar](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/composing-bulk-emails-with-select-and-send.md)
+          + {hide-from-toc}[Compondo Emails em Massa com o Select e Enviar](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/composing-bulk-emails-with-select-and-send.md)
           + [Envio de emails em grupo](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/sending-emails-via-group-email.md)
           + [Uso de um modelo na janela Compor](product-docs/marketo-sales-insight/actions/email/using-the-compose-window/using-a-template-in-the-compose-window.md)
       + Integrações de email {#email-integrations}

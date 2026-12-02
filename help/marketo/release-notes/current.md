@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # Notas de versão: novembro de 2026 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ Os recursos a seguir se enquadram no ciclo de lançamento padrão e começarão 
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Habilidade de observação</strong>: faça perguntas em linguagem simples para entender a atividade no seu ambiente do Marketo Engage (por exemplo, o que mudou o campo de uma pessoa, por que uma campanha agiu ou não, etc.).</td>
+   <td><strong>Habilidade do Surface Insights</strong>: faça perguntas em linguagem simples para entender seus dados do Marketo Engage. Explore relatórios e análises, investigue o uso de ativos e campanhas e muito mais.</td>
    <td>Lançado</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Capacidade de observação</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">Insights de superfície</a></td>
   </tr>
   <tr>
    <td> </td>
