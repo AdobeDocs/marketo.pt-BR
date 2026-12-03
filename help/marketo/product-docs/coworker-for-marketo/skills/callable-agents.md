@@ -4,9 +4,9 @@ title: Agentes chamáveis
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 44aea0fb30c2793856e910d7ecc638e2e661a6a9
+source-git-commit: bd5f1409b343f2825fa1d66fdf70bc2093514701
 workflow-type: tm+mt
-source-wordcount: '1971'
+source-wordcount: '2005'
 ht-degree: 1%
 ---
 # Agentes chamáveis {#callable-agents}
@@ -32,7 +32,7 @@ Os agentes com chamada permitem usar um agente de IA como uma etapa em uma Campa
 
    ![](assets/callable-agents-2.png)
 
-1. Selecione **[!UICONTROL Criar agente chamável]**.
+1. Select **[!UICONTROL Criar agente chamável]**.
 
    ![](assets/callable-agents-3.png)
 
@@ -98,7 +98,7 @@ Escolha um modelo para preencher previamente as instruções, os campos de entra
 
 ### Salvar como rascunho ou publicar {#save-as-a-draft-or-publish}
 
-Selecione **[!UICONTROL Salvar]** para salvar o agente como rascunho. Os rascunhos podem ser editados, mas não estão disponíveis como etapas de fluxo do Smart Campaign. Selecione **[!UICONTROL Salvar e publicar]** quando o agente estiver pronto. O Marketo Engage disponibiliza o agente como uma etapa de fluxo e retorna você à lista de agentes com uma confirmação de publicação. Selecione **[!UICONTROL Cancelar]** para sair sem salvar.
+Select **[!UICONTROL Save]** para salvar o agente como rascunho. Os rascunhos podem ser editados, mas não estão disponíveis como etapas de fluxo do Smart Campaign. Select **[!UICONTROL Salvar e publicar]** quando o agente estiver pronto. O Marketo Engage disponibiliza o agente como uma etapa de fluxo e retorna você à lista de agentes com uma confirmação de publicação. Select **[!UICONTROL Cancelar]** para sair sem salvar.
 
 | Status | Significado | Ação disponível |
 | --- | --- | --- |
@@ -108,14 +108,14 @@ Selecione **[!UICONTROL Salvar]** para salvar o agente como rascunho. Os rascunh
 
 ### Editar, verificar uso ou excluir {#edit-check-usage-or-delete}
 
-- Selecione **[!UICONTROL Editar]** em um rascunho para alterá-lo. **[!UICONTROL Salvar]** mantém você na página e mostra uma confirmação de &quot;Agente salvo&quot;. Você também pode selecionar **[!UICONTROL Salvar e publicar]**, **[!UICONTROL Cancelar]** ou **[!UICONTROL Excluir]**.
+- Select **[!UICONTROL Editar]** em um rascunho para alterá-lo. **[!UICONTROL Salvar]** mantém você na página e mostra uma confirmação de &quot;Agente salvo&quot;. Você também pode selecionar **[!UICONTROL Salvar e publicar]**, **[!UICONTROL Cancelar]** ou **[!UICONTROL Excluir]**.
 - Os agentes publicados estão congelados porque as Campanhas inteligentes podem depender deles. Crie um novo agente para fazer alterações.
 - Verifique **[!UICONTROL Usado por]** para ver quais Campanhas inteligentes fazem referência a um agente antes de excluir um agente ou alterar sua configuração de campanha.
 - Não é possível excluir um agente enquanto uma Campanha inteligente ainda o utilizar. Remova a etapa de fluxo do agente de cada campanha listada e exclua o agente.
 
 ## Integração de regras organizacionais {#organizational-rules-integration}
 
-### Nomeação de convenções {#naming-conventions}
+### Convenções de nomenclatura {#naming-conventions}
 
 - **Nome do agente:** 1-100 caracteres e exclusivo na assinatura. O nome também é usado na etapa de fluxo do Campaign inteligente. Escolha um nome reconhecível, como `Company Name Normalizer`.
 - **Nome do campo de saída:** Use letras, dígitos e sublinhados. O nome deve começar com uma letra ou um sublinhado, ser exclusivo e não pode ter mais de 64 caracteres.
@@ -140,7 +140,6 @@ Selecione **[!UICONTROL Salvar]** para salvar o agente como rascunho. Os rascunh
 | Campos de saída | 1-20; cada um deve mapear para um campo de lead atualizável |
 | Nome do campo de saída | Até 64 caracteres; letras, dígitos e sublinhados; começa com uma letra ou um sublinhado; único |
 | Instruções do campo de saída | Até 512 caracteres |
-| Clientes potenciais por solicitação | Até 1.000 clientes potenciais do Marketo Engage, processados em paralelo |
 
 ## Triagem de conteúdo e manuseio de dados {#content-screening-and-data-handling}
 
@@ -157,6 +156,8 @@ Quando você cria um agente ou edita suas instruções, o Marketo Engage filtra 
 1. O agente processa cada lead independentemente e retorna os campos de saída configurados.
 1. O Marketo Engage grava os resultados nos campos de clientes potenciais mapeados. Os campos alterados também aparecem como atividades padrão de alteração de valor de dados.
 1. A campanha passa para a próxima etapa.
+
+O tempo de processamento pode variar de acordo com a demanda de serviço. As solicitações em excesso são enfileiradas e o processamento pode ser retardado para gerenciar a demanda de maneira justa entre os clientes. Durante uma procura excepcionalmente elevada, os pedidos podem ser rejeitados.
 
 O processamento é assíncrono. A etapa de fluxo aguarda um resultado até a janela de espera da etapa de fluxo no Marketo Engage. Se um lead falhar (por exemplo, devido a um tempo limite), esse lead receberá uma atividade de erro e outros leads continuarão. Cada resultado aparece no registro de atividades do lead para o agente que pode ser chamado.
 
@@ -190,7 +191,7 @@ Antes de ativar uma campanha para todos os clientes potenciais:
 | Não é possível editar um agente publicado. | Os agentes publicados estão congelados. Crie um novo agente para fazer alterações. |
 | Não é possível excluir um agente. | Remova a etapa de fluxo de cada Campanha inteligente listada como usando o agente e, em seguida, exclua-a. |
 | Um nome de campo é relatado como reservado. | Escolha um nome de campo de saída diferente, como `qualificationReason`, e salve novamente. |
-| Alguns leads recebem uma atividade de erro. | Verifique o log de atividades do lead. Falhas individuais, incluindo tempos limite ou violações de política de conteúdo, não afetam outros leads. |
+| Alguns leads recebem uma atividade de erro. | Verifique o log de atividades do cliente potencial para obter detalhes sobre os erros. Podem ocorrer erros devido a tempos limite, violações de política de conteúdo ou demanda de serviço excepcionalmente alta. Uma falha em um lead não impede que outros leads sejam processados. |
 | Resultados inesperados. | Torne as instruções mais específicas, adicione exemplos, refine as instruções de campo e teste novamente com um pequeno conjunto de leads. |
 
 ## Próximas etapas {#next-steps}
