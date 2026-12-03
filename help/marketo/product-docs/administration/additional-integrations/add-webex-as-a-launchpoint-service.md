@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: a1d03d3aa38dbc3bac35338fefbd3368c2db5611
 workflow-type: tm+mt
-source-wordcount: '117'
-ht-degree: 4%
+source-wordcount: '105'
+ht-degree: 2%
 ---
 # Adicionar [!DNL Webex] como um Serviço [!DNL LaunchPoint] {#add-webex-as-a-launchpoint-service}
 
@@ -31,35 +31,29 @@ O Marketo Engage gerencia o registro e a participação no webinário do [!DNL W
 
 1. Em Meu Marketo, clique em **[!UICONTROL Administrador]**.
 
-   ![](assets/add-webex-as-a-launchpoint-service-1.png)
-
 1. Clique em **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/add-webex-as-a-launchpoint-service-2.png)
+   ![](assets/add-webex-as-a-launchpoint-service-1.png)
 
 1. Selecione **[!UICONTROL Novo]** e depois **[!UICONTROL Novo serviço]**.
 
-   ![](assets/add-webex-as-a-launchpoint-service-3.png)
+   ![](assets/add-webex-as-a-launchpoint-service-2.png)
 
 1. Insira um **[!UICONTROL Nome para Exibição]**. No menu suspenso **[!UICONTROL Serviço]**, selecione **[!UICONTROL Webex Webinars]**.
 
-   ![](assets/add-webex-as-a-launchpoint-service-4.png)
+   ![](assets/add-webex-as-a-launchpoint-service-3.png)
 
 1. Clique Em **[!UICONTROL Fazer Logon Nos Webex]**.
 
-   ![](assets/add-webex-as-a-launchpoint-service-5.png)
+   ![](assets/add-webex-as-a-launchpoint-service-4.png)
 
 1. Webex abre em uma nova guia. Faça logon usando as credenciais da Webex.
 
-   ![](assets/add-webex-as-a-launchpoint-service-6.png)
+1. Após o logon bem-sucedido do Webex, clique em **[!UICONTROL Criar]** no modal do Marketo.
 
-1. Após o logon bem-sucedido, a guia é fechada e o modal _Novo serviço_ no Marketo Engage lê &quot;Conta de webinários da Webex definida.&quot; Clique em **[!UICONTROL Criar]**.
-
-   ![](assets/add-webex-as-a-launchpoint-service-7.png)
+   ![](assets/add-webex-as-a-launchpoint-service-5.png)
 
 Seu **[!DNL Webex]** agora está sincronizado com o Marketo.
-
-![](assets/add-webex-as-a-launchpoint-service-8.png)
 
 >[!MORELIKETHIS]
 >
