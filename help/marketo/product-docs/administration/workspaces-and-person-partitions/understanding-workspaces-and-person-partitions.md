@@ -44,7 +44,7 @@ ht-degree: 74%
 
 >[!CAUTION]
 >
->Os espaços de trabalho podem ser complexos de configurar. Contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para descobrir se eles são adequados para você.
+>Os espaços de trabalho podem ser complexos de configurar. Contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR) para descobrir se eles são adequados para você.
 
 Os espaços de trabalho são áreas separadas no Marketo que contêm ativos de marketing, como programas, páginas de destino, emails e muito mais. Eles podem ser usados por várias pessoas. Cada usuário tem acesso a um ou mais espaços de trabalho.
 
@@ -136,7 +136,7 @@ Para mover ativos para um novo espaço de trabalho, coloque-os em uma pasta e ar
 
 ## Partições de pessoas {#person-partitions}
 
-As partições de pessoas atuam como bancos de dados separados. Cada partição tem suas próprias pessoas, que não são desduplicadas nem combinadas com outras partições. Se o caso de uso comercial exigir registros duplicados com o mesmo endereço de email, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
+As partições de pessoas atuam como bancos de dados separados. Cada partição tem suas próprias pessoas, que não são desduplicadas nem combinadas com outras partições. Se o caso de uso comercial exigir registros duplicados com o mesmo endereço de email, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR).
 
 Você pode atribuir partições de pessoas a [espaços de trabalho](create-a-new-workspace.md) nas seguintes configurações:
 

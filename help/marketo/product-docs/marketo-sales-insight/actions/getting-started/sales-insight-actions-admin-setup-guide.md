@@ -27,7 +27,7 @@ ht-degree: 3%
 
 >[!PREREQUISITES]
 >
->* Confirme com a Equipe de Conta da Adobe (seu Gerente de Conta) que as Ações MSI foram habilitadas para sua Conta da Marketo Engage (se você não tiver um Gerente de Conta, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}).
+>* Confirme com a Equipe de Conta da Adobe (seu Gerente de Conta) que as Ações MSI foram habilitadas para sua Conta da Marketo Engage (se você não tiver um Gerente de Conta, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}).
 >* A sincronização do Marketo/Salesforce deve estar configurada.
 
 <table>

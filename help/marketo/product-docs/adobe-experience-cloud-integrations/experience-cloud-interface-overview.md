@@ -70,7 +70,7 @@ Clique no ícone do seu perfil para alterar o idioma ou outras preferências da 
 
 **Não consigo fazer logon no [!DNL Marketo Engage] por meio da Interface da Experience Cloud. Qual pode ser o problema?**
 
-Se você conseguir fazer logon na Adobe Experience Cloud, mas vir o erro “Falha ao carregar página”, o problema pode estar no [!DNL Marketo Engage]. Entre em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para obter assistência.
+Se você conseguir fazer logon na Adobe Experience Cloud, mas vir o erro “Falha ao carregar página”, o problema pode estar no [!DNL Marketo Engage]. Entre em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR) para obter assistência.
 
 **Para onde foi o Histórico do usuário, a Pesquisa global, as notificações do Marketo e a Bandeja de tarefas?**
 

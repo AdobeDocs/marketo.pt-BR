@@ -22,4 +22,4 @@ Não recebeu o email de verificação de nós?
 
 Primeiro, verifique se ele não está na sua pasta de spam.
 
-Se você não encontrar o email lá, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
+Se você não encontrar o email lá, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR).

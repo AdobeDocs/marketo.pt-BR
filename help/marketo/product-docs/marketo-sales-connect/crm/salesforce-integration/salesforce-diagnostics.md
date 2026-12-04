@@ -65,7 +65,7 @@ Parte de nossa integração [!DNL Salesforce] inclui uma página de Diagnóstico
 **Categoria:** Outro
 **Mensagem:** não pode fazer referência ao lead convertido
 **O que está acontecendo:** estamos tentando fazer logon em um cliente potencial convertido durante o Registro de Atividades Mais Recentes para Contatos e Clientes Potenciais. Também vi alguns desses para lançamentos.
-**Etapas de solução de problemas:** relate qualquer instância disso à nossa [equipe de suporte](https://experienceleague.adobe.com/support/v2/).
+**Etapas de solução de problemas:** relate qualquer instância disso à nossa [equipe de suporte](https://experienceleague.adobe.com/support/v2/?lang=pt-BR).
 
 <br> 
 

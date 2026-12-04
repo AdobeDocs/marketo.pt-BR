@@ -32,7 +32,7 @@ O recurso Webinars interativos é a plataforma de webinário integrada no Market
 
 >[!IMPORTANT]
 >
->Os webinários interativos viabilizados pelo Adobe Connect são um recurso com integração incorporada ao Adobe Connect. O uso de webinários interativos está sujeito a termos e condições adicionais. Revise seu contrato ou [contate a Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} para saber sobre os termos e condições adicionais.
+>Os webinários interativos viabilizados pelo Adobe Connect são um recurso com integração incorporada ao Adobe Connect. O uso de webinários interativos está sujeito a termos e condições adicionais. Revise seu contrato ou [contate a Adobe](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"} para saber sobre os termos e condições adicionais.
 
 ## O que são webinários interativos? {#what-is-interactive-webinars}
 

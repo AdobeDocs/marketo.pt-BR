@@ -63,7 +63,7 @@ Um programa pode ser importado de uma assinatura do Marketo Engage para outra. P
    >
    >* A Importação de programa só está disponível para usuários com as funções com a permissão Importar programa habilitada. Saiba mais sobre [gerenciamento de funções e permissões de usuário](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}.
    >
-   >* Para conectar uma conta de sandbox à sua assinatura ativa, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >* Para conectar uma conta de sandbox à sua assinatura ativa, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
 
 1. Select uma **[!UICONTROL Assinatura]** do Marketo e um programa para importar. Clique em **[!UICONTROL Next]**.
 

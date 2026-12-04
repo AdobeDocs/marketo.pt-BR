@@ -35,7 +35,7 @@ Aqui você pode atualizar seu nome e/ou senha.
 
 >[!NOTE]
 >
->Seu endereço de email está definido para exibição somente. Se você também precisar alterar isso, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
+>Seu endereço de email está definido para exibição somente. Se você também precisar alterar isso, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR).
 
 Você também pode alterar sua senha nesta seção. As etapas são descritas neste documento.
 

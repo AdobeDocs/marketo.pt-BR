@@ -17,4 +17,4 @@ ht-degree: 34%
 ---
 # Não consigo entrar na minha conta. O que eu faço? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-No momento, a única maneira de desbloquear sua conta é contatando o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/#).
+No momento, a única maneira de desbloquear sua conta é contatando o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR#).

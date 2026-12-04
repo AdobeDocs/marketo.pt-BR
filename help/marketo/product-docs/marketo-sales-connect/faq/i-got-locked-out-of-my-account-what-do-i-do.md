@@ -18,4 +18,4 @@ ht-degree: 29%
 ---
 # Não consigo entrar na minha conta. O que eu faço? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Se você excedeu o número de tentativas de logon, sua conta será bloqueada. Contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/#) para obter ajuda para desbloqueá-lo.
+Se você excedeu o número de tentativas de logon, sua conta será bloqueada. Contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR#) para obter ajuda para desbloqueá-lo.

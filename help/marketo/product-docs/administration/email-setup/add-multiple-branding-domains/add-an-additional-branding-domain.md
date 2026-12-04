@@ -52,7 +52,7 @@ Adicione outro domínio de marca ao executar várias marcas em uma única instâ
 >
 >* _Tornar Domínio Primário_: Transforme este domínio em seu domínio primário. Todos os emails existentes não enviados que estiverem definidos como &quot;Padrão&quot; e todos os emails recém-criados serão padronizados para o domínio primário. Você pode [substituir isto por email](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/overwrite-primary-domain-for-emails.md){target="_blank"}.
 >
->* _Gerar Certificado SSL_: você pode criar uma SSL (Secure Sockets Layer) com a criação do domínio. O primeiro domínio de rastreamento iniciará uma configuração única da infraestrutura que pode levar algumas horas. Você será notificado após a conclusão e poderá configurar o primeiro domínio. Para adicionar SSL aos seus domínios existentes, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+>* _Gerar Certificado SSL_: você pode criar uma SSL (Secure Sockets Layer) com a criação do domínio. O primeiro domínio de rastreamento iniciará uma configuração única da infraestrutura que pode levar algumas horas. Você será notificado após a conclusão e poderá configurar o primeiro domínio. Para adicionar SSL aos seus domínios existentes, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
 
 ## Editar SSLs para domínios existentes
 
@@ -98,19 +98,19 @@ Siga estas etapas para habilitar o SSL nos domínios existentes.
   </tr>
   <tr>
     <td><i>Erro inesperado encontrado ao criar um domínio. Entre em contato com o Suporte para obter assistência.</i></td>
-    <td>Ocorreu um erro inesperado. Colete logs e detalhes de erros e encaminhe o problema para o <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Suporte da Marketo</a>.</td>
+    <td>Ocorreu um erro inesperado. Colete logs e detalhes de erros e encaminhe o problema para o <a href="https://experienceleague.adobe.com/support/v2/?lang=pt-BR" target="_blank">Suporte da Marketo</a>.</td>
   </tr>
 </tbody></table>
 
 ## Itens a Observar {#things-to-note}
 
-* **Mapeamento de DNS para o domínio para o Marketo Engage**: antes de adicionar domínios na interface do usuário, você deve [mapear CNAMEs para um domínio fornecido pela Marketo](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
+* **Mapeamento de DNS para o domínio para o Marketo Engage**: antes de adicionar domínios na interface do usuário, você deve [mapear CNAMEs para um domínio fornecido pela Marketo](https://experienceleague.adobe.com/pt-br/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **SSLs personalizados**: se você precisar de um SSL personalizado, envie um [Tíquete de suporte](https://experienceleague.adobe.com/support/v2/){target="_blank"}. Não use a caixa de seleção de autoatendimento para criação de SSL.
+* **SSLs personalizados**: se você precisar de um SSL personalizado, envie um [Tíquete de suporte](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}. Não use a caixa de seleção de autoatendimento para criação de SSL.
 
-* **SSLs pré-existentes**: ao adicionar um domínio, o sistema verifica se há SSLs pré-existentes, que podem ter sido criados manualmente anteriormente. Se encontrar essa validação, crie seu domínio sem selecionar a criação de SSL e contate o [Suporte](https://experienceleague.adobe.com/support/v2/){target="_blank"} para conectá-los.
+* **SSLs pré-existentes**: ao adicionar um domínio, o sistema verifica se há SSLs pré-existentes, que podem ter sido criados manualmente anteriormente. Se encontrar essa validação, crie seu domínio sem selecionar a criação de SSL e contate o [Suporte](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"} para conectá-los.
 
-* **Exclusão de domínios**: a exclusão automática de um domínio **não** exclui o certificado SSL. Essa proteção evita erros de usuário que resultam na ausência de certificados SSL em um site. Se você deseja remover os certificados SSL, [contate o Suporte](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* **Exclusão de domínios**: a exclusão automática de um domínio **não** exclui o certificado SSL. Essa proteção evita erros de usuário que resultam na ausência de certificados SSL em um site. Se você deseja remover os certificados SSL, [contate o Suporte](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
 
 * Se o domínio adicionado estiver listado como qualquer coisa diferente de CNAME, a capacidade de adicionar mais domínios de rastreamento de marca será bloqueada. Será necessário editar qualquer domínio existente e garantir que ele seja um registro CNAME e não, por exemplo, um registro A. O botão Adicionar verifica dinamicamente apenas CNAMEs.
 

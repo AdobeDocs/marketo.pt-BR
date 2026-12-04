@@ -75,7 +75,7 @@ As ações exigem que você ative uma nova instância com um usuário de produç
 
 ## Solicite que a instância de suas ações seja convertida para ser compatível com sua sandbox da Salesforce {#request-your-actions-instance-be-converted}
 
-1. Contate o [Suporte da Marketo Engage](https://experienceleague.adobe.com/support/v2/){target="_blank"} para solicitar que sua nova instância de Ações do Sales Insight seja configurada para ser compatível com a Sandbox da Salesforce.
+1. Contate o [Suporte da Marketo Engage](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"} para solicitar que sua nova instância de Ações do Sales Insight seja configurada para ser compatível com a Sandbox da Salesforce.
 
 1. Para testar se tudo está configurado corretamente, tente fazer logon usando o botão &quot;Fazer logon com o Salesforce&quot; na página toutapp.com/login.
 

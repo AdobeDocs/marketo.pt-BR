@@ -52,7 +52,7 @@ Saiba como criar um campo personalizado no Marketo Engage para armazenar e captu
 
    >[!NOTE]
    >
-   >Embora você não possa selecionar o objeto _Empresa_ sozinho, é possível solicitá-lo entrando em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Embora você não possa selecionar o objeto _Empresa_ sozinho, é possível solicitá-lo entrando em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
 
 1. Escolha o campo _[!UICONTROL Tipo]_. Isso mudará como ele é renderizado em Smart Lists e formulários no Marketo.
 

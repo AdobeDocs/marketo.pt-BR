@@ -21,7 +21,7 @@ ht-degree: 0%
 ---
 # Instalar o Suplemento Marketo para [!DNL Outlook] com uma Chave Corporativa {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-Muitas vezes, os representantes de vendas não têm privilégios administrativos em seus laptops e suas equipes de TI são responsáveis pela instalação remota de todos os softwares. O Suplemento Marketo para Outlook pode ser instalado dessa maneira usando sua Chave corporativa, que pode ser encontrada na seção Sales Insight de Admin. Se você não vir o botão Exibir Chave Corporativa, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para habilitá-lo.
+Muitas vezes, os representantes de vendas não têm privilégios administrativos em seus laptops e suas equipes de TI são responsáveis pela instalação remota de todos os softwares. O Suplemento Marketo para Outlook pode ser instalado dessa maneira usando sua Chave corporativa, que pode ser encontrada na seção Sales Insight de Admin. Se você não vir o botão Exibir Chave Corporativa, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR) para habilitá-lo.
 
 >[!PREREQUISITES]
 >

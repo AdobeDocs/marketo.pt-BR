@@ -34,7 +34,7 @@ Navegue até a seção **[!UICONTROL Modelos e Integridade dos Dados]** em **[!U
 
 ![Imagem 1](assets/models-and-insights-1.png)
 
-* **Status do Treinamento**: indica se seu modelo está treinando ativamente (melhorando as previsões). O treinamento ocorre automaticamente a cada duas semanas. Qualquer modelo que esteja _Processando_ pode levar até 24 horas para ser concluído. Para qualquer modelo _com falha_, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* **Status do Treinamento**: indica se seu modelo está treinando ativamente (melhorando as previsões). O treinamento ocorre automaticamente a cada duas semanas. Qualquer modelo que esteja _Processando_ pode levar até 24 horas para ser concluído. Para qualquer modelo _com falha_, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
 * **Status da Pontuação**: indica se o modelo está calculando previsões ativamente (porcentagens de probabilidade) para membros do programa.
 * **Desempenho**: categorização da integridade do seu modelo com base na Integridade dos Dados e na Qualidade dos Dados (veja abaixo).
 * **Integridade dos Dados**: porcentagem de atributos de dados que estão presentes/completos.

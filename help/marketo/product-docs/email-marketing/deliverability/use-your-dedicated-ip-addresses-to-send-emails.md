@@ -51,8 +51,8 @@ Para maximizar a capacidade de entrega a longo prazo, os Consultores de capacida
 
 >[!TIP]
 >
->Mantenha seu banco de dados limpo para manter a capacidade de delivery alta. [O Adobe exige](https://www.adobe.com/legal/terms/aup.html) que os clientes só enviem comunicações de marketing para pessoas que aceitaram/solicitaram receber email. Não enviar e-mail não solicitado.
+>Mantenha seu banco de dados limpo para manter a capacidade de delivery alta. [O Adobe exige](https://www.adobe.com/br/legal/terms/aup.html) que os clientes só enviem comunicações de marketing para pessoas que aceitaram/solicitaram receber email. Não enviar e-mail não solicitado.
 
 >[!CAUTION]
 >
->Se você observar um alto número de rejeições ou qualquer outro problema, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/). Para um suporte mais focado, a fim de saber como manter um banco de dados limpo e aumentar o engajamento com seu programa, os consultores de capacidade de entrega de email da Marketo podem ser engajados em um pacote de Serviços personalizados.
+>Se você observar um alto número de rejeições ou qualquer outro problema, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR). Para um suporte mais focado, a fim de saber como manter um banco de dados limpo e aumentar o engajamento com seu programa, os consultores de capacidade de entrega de email da Marketo podem ser engajados em um pacote de Serviços personalizados.

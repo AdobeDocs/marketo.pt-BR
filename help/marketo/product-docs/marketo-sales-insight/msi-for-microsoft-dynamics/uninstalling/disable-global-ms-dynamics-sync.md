@@ -37,4 +37,4 @@ Siga estas etapas simples para desabilitar a sincronização do [!DNL MS Dynamic
 
    >[!NOTE]
    >
-   >Se você não vir o botão [!UICONTROL Desabilitar Sincronização] em sua instância, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Se você não vir o botão [!UICONTROL Desabilitar Sincronização] em sua instância, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR).

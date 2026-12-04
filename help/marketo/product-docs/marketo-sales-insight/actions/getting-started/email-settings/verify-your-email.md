@@ -41,4 +41,4 @@ Se você tiver uma identidade de email que não foi verificada, siga as etapas a
 
 >[!NOTE]
 >
->Se você não receber o email de verificação, verifique sua pasta de spam. Se não estiver lá, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
+>Se você não receber o email de verificação, verifique sua pasta de spam. Se não estiver lá, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR).

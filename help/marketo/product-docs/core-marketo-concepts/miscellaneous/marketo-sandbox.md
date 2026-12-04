@@ -49,7 +49,7 @@ Uma sandbox da Marketo não pode ser sincronizada com o CRM normal se já estive
 
 ## Cópia da instância {#instance-copy}
 
-É possível enviar um caso de suporte solicitando uma cópia de instância única para preencher sua sandbox. No entanto, a cópia da instância não trará _tudo_. Entre em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para obter detalhes.
+É possível enviar um caso de suporte solicitando uma cópia de instância única para preencher sua sandbox. No entanto, a cópia da instância não trará _tudo_. Entre em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR) para obter detalhes.
 
 >[!NOTE]
 >

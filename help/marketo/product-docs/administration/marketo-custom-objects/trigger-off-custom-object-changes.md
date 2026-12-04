@@ -36,7 +36,7 @@ ht-degree: 5%
 >
 >* Como acionador, não como filtro
 >
->Contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para habilitar os Gatilhos de Alteração de Objeto Personalizado.
+>Contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR) para habilitar os Gatilhos de Alteração de Objeto Personalizado.
 
 Em uma lista inteligente de campanha inteligente, é possível acionar uma ação de fluxo quando um objeto personalizado é adicionado a uma pessoa ou empresa. Você também pode criar uma lista inteligente que usa uma _alteração_ em um objeto personalizado como um disparador. Por exemplo, use-o para enviar um email quando um nome de curso for atualizado.
 

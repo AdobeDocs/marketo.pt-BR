@@ -85,7 +85,7 @@ Por exemplo:
 
 Notifique a equipe de marketing quando concluir esse processo.
 
-`4` **Entre em contato com o [Suporte da Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} para iniciar o processo de provisionamento de um certificado SSL.**
+`4` **Entre em contato com o [Suporte da Adobe](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"} para iniciar o processo de provisionamento de um certificado SSL.**
 
 Esse processo pode levar até 3 dias úteis para ser concluído.
 
@@ -295,7 +295,7 @@ Há dois tipos de alinhamento para o DMARC — alinhamento DKIM e alinhamento SP
 
   * Configurar o DMARC para o domínio Return-Path com marca
 
-* Se você estiver enviando emails da Marketo Engage por meio de um IP dedicado e ainda não tiver implementado um caminho de retorno com marca, ou se não tiver certeza se já implementou, abra um tíquete com o [Suporte da Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* Se você estiver enviando emails da Marketo Engage por meio de um IP dedicado e ainda não tiver implementado um caminho de retorno com marca, ou se não tiver certeza se já implementou, abra um tíquete com o [Suporte da Adobe](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
 
 * Se você estiver enviando emails do Marketo Engage por meio de um pool compartilhado de IPs, poderá ver se está qualificado para IPs Confiáveis ao [aplicar aqui](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}. O return-path com marca é oferecido gratuitamente para quem envia emails de IPs confiáveis do Marketo Engage. Se aprovado para este programa, entre em contato com o Suporte da Adobe para configurar o return-path com marca.
 

@@ -26,4 +26,4 @@ Se você estiver recebendo um &quot;Erro inesperado&quot; no Gmail ao tentar env
 
 1. Depois de desconectar, clique em **[!UICONTROL Conectar-se ao Google]**.
 
-   Depois de se reconectar, volte para o Gmail, atualize a página e tente enviar o email novamente. Se ainda não funcionar, [envie um tíquete](https://experienceleague.adobe.com/support/v2/) para nossa Equipe de Suporte.
+   Depois de se reconectar, volte para o Gmail, atualize a página e tente enviar o email novamente. Se ainda não funcionar, [envie um tíquete](https://experienceleague.adobe.com/support/v2/?lang=pt-BR) para nossa Equipe de Suporte.

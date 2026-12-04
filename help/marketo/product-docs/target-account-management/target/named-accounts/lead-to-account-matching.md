@@ -58,11 +58,11 @@ Como a correspondência entre lead e conta do Marketo é um recurso interno do [
 
 >[!NOTE]
 >
->Se você usar LeanData no Salesforce para fazer a correspondência entre lead e conta, a Marketo terá uma integração que sincronizará essas correspondências com a sua instância do Marketo. Para habilitar esse recurso, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/). Saiba como configurar o LeanData abaixo.
+>Se você usar LeanData no Salesforce para fazer a correspondência entre lead e conta, a Marketo terá uma integração que sincronizará essas correspondências com a sua instância do Marketo. Para habilitar esse recurso, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR). Saiba como configurar o LeanData abaixo.
 
 ## Utilização de LeanData para correspondência entre lead e conta {#using-leandata-for-lead-to-account-matching}
 
-Depois que o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) tiver habilitado o LeanData para sua conta, siga as etapas abaixo para configurá-lo.
+Depois que o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR) tiver habilitado o LeanData para sua conta, siga as etapas abaixo para configurá-lo.
 
 1. No Salesforce, clique em **[!UICONTROL Início da Instalação]** na navegação à esquerda.
 

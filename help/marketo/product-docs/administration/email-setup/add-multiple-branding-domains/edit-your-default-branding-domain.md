@@ -56,4 +56,4 @@ Agora você pode [adicionar outros domínios de marca](/help/marketo/product-doc
 
 >[!NOTE]
 >
->Se precisar atualizar ou remover um SSL existente, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+>Se precisar atualizar ou remover um SSL existente, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
