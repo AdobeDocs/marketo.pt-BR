@@ -4,10 +4,10 @@ title: Gerenciar seu perfil
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 8%
+source-wordcount: '276'
+ht-degree: 5%
 ---
 # Gerenciar seu perfil {#manage-your-profile}
 
@@ -27,7 +27,7 @@ Aqui você pode atualizar seu nome e/ou senha.
 
 >[!NOTE]
 >
->Seu endereço de email está definido para exibição somente. Se você também precisar alterar isso, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+>Seu endereço de email está definido para exibição somente. Se você também precisar alterar isso, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
 
 Você também pode alterar sua senha nesta seção. As etapas são descritas neste documento.
 

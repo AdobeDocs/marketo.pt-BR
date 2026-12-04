@@ -1,5 +1,5 @@
 ---
-description: Saiba mais sobre a interface do Adobe Experience Cloud e o shell unificado que fornecem o Marketo Engage em uma única instância. Use-o para fazer logon, alternar entre produtos da Adobe e acessar a ajuda e as notificações.
+description: Saiba mais sobre a interface da Adobe Experience Cloud e o shell unificado que fornecem o Marketo Engage em uma única instância. Use-o para fazer logon, alternar entre produtos da Adobe e acessar a ajuda e as notificações.
 title: Visão geral da interface da Adobe Experience Cloud
 exl-id: 7aaf6926-c921-4182-a8ef-d594643a5c1c
 feature: Integrations
@@ -17,22 +17,20 @@ feature_v2:
 subfeature_v2:
   - id: d1956f52-ecfd-4e01-8941-47af238acb0d
     internal-label: Help center
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 312
-ht-degree: 55%
-
+source-wordcount: '309'
+ht-degree: 53%
 ---
-
 # Visão geral da interface da Adobe Experience Cloud {#adobe-experience-cloud-interface-overview}
 
 A interface da Adobe Experience Cloud alinha a aparência do ambiente (shell) dos aplicativos e serviços da Adobe Experience Cloud. Mas é mais do que um novo design. Ele é um aplicativo de página única que fornece experiência do usuário em uma única instância.
 
 ## Fluxo de usuário {#user-flow}
 
-Se você ainda não tiver feito logon em um produto Adobe Experience Cloud, faça logon diretamente no [!DNL Marketo Engage] aqui: [https://experience.adobe.com/marketo-engage](https://experience.adobe.com/marketo-engage).
+Se você ainda não tiver feito logon em um produto da Adobe Experience Cloud, faça logon diretamente no [!DNL Marketo Engage] aqui: [https://experience.adobe.com/marketo-engage](https://experience.adobe.com/marketo-engage).
 
-Se você _já estiver conectado a um produto Adobe Experience Cloud, clique no ícone de menu e selecione **[!DNL Marketo Engage]**._
+Se você _já tiver feito logon em um produto da Adobe Experience Cloud, clique no ícone de menu e selecione **[!DNL Marketo Engage]**._
 
 ![](assets/unified-shell-overview-1.png)
 
@@ -70,9 +68,9 @@ Clique no ícone do seu perfil para alterar o idioma ou outras preferências da 
 
 ## Perguntas frequentes {#faq}
 
-**Não consigo fazer logon no [!DNL Marketo Engage] por meio da Interface do Experience Cloud. Qual pode ser o problema?**
+**Não consigo fazer logon no [!DNL Marketo Engage] por meio da Interface da Experience Cloud. Qual pode ser o problema?**
 
-Se você conseguir fazer logon na Adobe Experience Cloud, mas vir o erro “Falha ao carregar página”, o problema pode estar no [!DNL Marketo Engage]. Entre em contato com o [Suporte da Marketo](https://nation.marketo.com/t5/support/ct-p/Support) para obter assistência.
+Se você conseguir fazer logon na Adobe Experience Cloud, mas vir o erro “Falha ao carregar página”, o problema pode estar no [!DNL Marketo Engage]. Entre em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para obter assistência.
 
 **Para onde foi o Histórico do usuário, a Pesquisa global, as notificações do Marketo e a Bandeja de tarefas?**
 

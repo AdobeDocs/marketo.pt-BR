@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '203'
-ht-degree: 8%
+source-wordcount: '200'
+ht-degree: 5%
 ---
 # Acionar alterações de objeto personalizado {#trigger-off-custom-object-changes}
 
@@ -36,7 +36,7 @@ ht-degree: 8%
 >
 >* Como acionador, não como filtro
 >
->Contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) para habilitar os Gatilhos de Alteração de Objeto Personalizado.
+>Contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para habilitar os Gatilhos de Alteração de Objeto Personalizado.
 
 Em uma lista inteligente de campanha inteligente, é possível acionar uma ação de fluxo quando um objeto personalizado é adicionado a uma pessoa ou empresa. Você também pode criar uma lista inteligente que usa uma _alteração_ em um objeto personalizado como um disparador. Por exemplo, use-o para enviar um email quando um nome de curso for atualizado.
 
@@ -56,7 +56,7 @@ Em uma lista inteligente de campanha inteligente, é possível acionar uma açã
 
    ![](assets/trigger-off-custom-object-changes-3.png)
 
-1. Selecione o [!UICONTROL atributo do acionador].
+1. Select o [!UICONTROL atributo do acionador].
 
    ![](assets/trigger-off-custom-object-changes-4.png)
 

@@ -33,10 +33,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '553'
-ht-degree: 76%
+source-wordcount: '547'
+ht-degree: 74%
 ---
 # Noções básicas dos espaços de trabalho e partições de pessoas {#understanding-workspaces-and-person-partitions}
 
@@ -44,7 +44,7 @@ ht-degree: 76%
 
 >[!CAUTION]
 >
->Os espaços de trabalho podem ser complexos de configurar. Contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) para descobrir se eles são adequados para você.
+>Os espaços de trabalho podem ser complexos de configurar. Contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para descobrir se eles são adequados para você.
 
 Os espaços de trabalho são áreas separadas no Marketo que contêm ativos de marketing, como programas, páginas de destino, emails e muito mais. Eles podem ser usados por várias pessoas. Cada usuário tem acesso a um ou mais espaços de trabalho.
 
@@ -136,7 +136,7 @@ Para mover ativos para um novo espaço de trabalho, coloque-os em uma pasta e ar
 
 ## Partições de pessoas {#person-partitions}
 
-As partições de pessoas atuam como bancos de dados separados. Cada partição tem suas próprias pessoas, que não são desduplicadas nem combinadas com outras partições. Se o caso de uso comercial exigir registros duplicados com o mesmo endereço de email, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+As partições de pessoas atuam como bancos de dados separados. Cada partição tem suas próprias pessoas, que não são desduplicadas nem combinadas com outras partições. Se o caso de uso comercial exigir registros duplicados com o mesmo endereço de email, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
 
 Você pode atribuir partições de pessoas a [espaços de trabalho](create-a-new-workspace.md) nas seguintes configurações:
 

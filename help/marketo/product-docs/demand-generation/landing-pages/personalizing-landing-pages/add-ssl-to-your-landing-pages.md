@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: edda586e-0147-48f2-b791-992622a00783
     internal-label: Landing pages
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '875'
-ht-degree: 14%
+source-wordcount: '863'
+ht-degree: 11%
 ---
 # Adicionar SSL às páginas de destino {#add-ssl-to-your-landing-pages}
 
@@ -41,7 +41,7 @@ Adicione SSL automaticamente para todos os aliases de domínio criados como part
 
    ![](assets/add-ssl-to-your-landing-pages-1.png)
 
-1. Selecione **Páginas de aterrissagem** na árvore. Na guia **Regras**, clique no menu suspenso **Novo** e selecione **Novo Alias de Domínio**.
+1. **Páginas de Aterrissagem** do Select da árvore. Na guia **Regras**, clique no menu suspenso **Novo** e selecione **Novo Alias de Domínio**.
 
    ![](assets/add-ssl-to-your-landing-pages-2.png)
 
@@ -79,7 +79,7 @@ Siga estas etapas para habilitar o SSL para seus aliases de domínio existentes.
 
 1. Na página, selecione a guia **[!UICONTROL Regras]** na parte superior.
 
-1. Selecione a linha de alias de domínio que você deseja editar e clique em **[!UICONTROL Adicionar SSL]** na parte superior.
+1. Select a linha de alias de domínio que você deseja editar e clique em **[!UICONTROL Adicionar SSL]** na parte superior.
 
    ![Área de administração - Integração > Páginas de aterrissagem - guia Regras - selecionar alias de domínio](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
 
@@ -123,16 +123,16 @@ Abaixo você encontrará mensagens de erro que poderá receber junto com suas de
   </tr>
   <tr>
     <td><i>Erro inesperado encontrado ao criar um domínio. Entre em contato com o Suporte para obter assistência.</i></td>
-    <td>Ocorreu um erro inesperado. Colete logs e detalhes de erros e encaminhe o problema para o <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Suporte da Marketo</a>.</td>
+    <td>Ocorreu um erro inesperado. Colete logs e detalhes de erros e encaminhe o problema para o <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Suporte da Marketo</a>.</td>
   </tr>
 </tbody></table>
 
 ## Itens a Observar {#things-to-note}
 
-* **Mapeamento de DNS para o domínio para o Marketo Engage**: antes de adicionar domínios na interface do usuário, você deve [mapear CNAMEs para um domínio fornecido pela Marketo](https://experienceleague.adobe.com/pt-br/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
+* **Mapeamento de DNS para o domínio para o Marketo Engage**: antes de adicionar domínios na interface do usuário, você deve [mapear CNAMEs para um domínio fornecido pela Marketo](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **SSLs personalizados**: se você precisar de um SSL personalizado, envie um [Tíquete de suporte](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. Não use a caixa de seleção de autoatendimento para criação de SSL.
+* **SSLs personalizados**: se você precisar de um SSL personalizado, envie um [Tíquete de suporte](https://experienceleague.adobe.com/support/v2/){target="_blank"}. Não use a caixa de seleção de autoatendimento para criação de SSL.
 
-* **SSLs pré-existentes**: ao adicionar um domínio, o sistema verifica se há SSLs pré-existentes, que podem ter sido criados manualmente antes. Se encontrar essa validação, crie seu domínio sem selecionar a criação de SSL e nós os conectaremos para você. [Contate o Suporte](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} para obter detalhes ou opções adicionais.
+* **SSLs pré-existentes**: ao adicionar um domínio, o sistema verifica se há SSLs pré-existentes, que podem ter sido criados manualmente antes. Se encontrar essa validação, crie seu domínio sem selecionar a criação de SSL e nós os conectaremos para você. [Contate o Suporte](https://experienceleague.adobe.com/support/v2/){target="_blank"} para obter detalhes ou opções adicionais.
 
-* **Exclusão de domínios**: a exclusão automática de um domínio **não** exclui o certificado SSL. Essa proteção evita erros de usuário que resultam na ausência de certificados SSL em um site. Se você deseja remover os certificados SSL, [contate o Suporte](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Exclusão de domínios**: a exclusão automática de um domínio **não** exclui o certificado SSL. Essa proteção evita erros de usuário que resultam na ausência de certificados SSL em um site. Se você deseja remover os certificados SSL, [contate o Suporte](https://experienceleague.adobe.com/support/v2/){target="_blank"}.

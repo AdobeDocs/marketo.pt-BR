@@ -21,13 +21,11 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 255
-ht-degree: 5%
-
+source-wordcount: '252'
+ht-degree: 2%
 ---
-
 # Aprovar uma segmentação {#approve-a-segmentation}
 
 Uma segmentação precisa ser aprovada antes de ser usada.
@@ -73,7 +71,7 @@ Uma segmentação precisa ser aprovada antes de ser usada.
 >
 >O número total de segmentos que você pode criar em uma segmentação depende do número e do tipo de filtros usados e também da complexidade da lógica dos seus segmentos. Embora você possa criar até 100 segmentos usando campos padrão, usar outros tipos de filtros pode aumentar a complexidade e sua segmentação pode deixar de ser aprovada. Alguns exemplos são: campos personalizados, membro de lista, campos de proprietário de lead e estágios de receita.
 >
->Se você receber uma mensagem de erro durante a aprovação e precisar de assistência para reduzir a complexidade da segmentação, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+>Se você receber uma mensagem de erro durante a aprovação e precisar de assistência para reduzir a complexidade da segmentação, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
 
 >[!MORELIKETHIS]
 >

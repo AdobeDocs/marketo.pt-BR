@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 3%
-
+source-wordcount: '303'
+ht-degree: 1%
 ---
-
 # Sandbox do Marketo {#marketo-sandbox}
 
 Uma sandbox da Marketo Engage é uma instância adicional usada para fins de teste antes da implementação no ambiente de produção.
@@ -51,7 +49,7 @@ Uma sandbox da Marketo não pode ser sincronizada com o CRM normal se já estive
 
 ## Cópia da instância {#instance-copy}
 
-É possível enviar um caso de suporte solicitando uma cópia de instância única para preencher sua sandbox. No entanto, a cópia da instância não trará _tudo_. Entre em contato com o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) para obter detalhes.
+É possível enviar um caso de suporte solicitando uma cópia de instância única para preencher sua sandbox. No entanto, a cópia da instância não trará _tudo_. Entre em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) para obter detalhes.
 
 >[!NOTE]
 >

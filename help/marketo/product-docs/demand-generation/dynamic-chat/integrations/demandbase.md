@@ -13,13 +13,11 @@ feature_v2:
 subfeature_v2:
   - id: c942e9f6-ed06-481a-abdd-1195363d1452
     internal-label: Dynamic Chat
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 221
-ht-degree: 13%
-
+source-wordcount: '218'
+ht-degree: 10%
 ---
-
 # Demandbase {#demandbase}
 
 Os usuários da Demandbase podem usar atributos de pessoa da Demandbase para direcionamento de diálogo, identidade visual condicional e roteamento personalizado no Dynamic Chat.
@@ -38,13 +36,13 @@ As etapas abaixo devem ser executadas _em sua conta do Demandbase_.
 
 1. No menu suspenso _Nome da Integração_, selecione **Adobe Dynamic Chat**.
 
-1. Selecione o botão de opção **Lado do servidor**.
+1. Clique no botão de opção **Lado do servidor**.
 
 1. Clique em **Criar**.
 
 1. Usando o ícone _copiar_, copie a cadeia de caracteres do token da API na parte inferior da página.
 
-1. Envie um tíquete com o [Suporte da Marketo](https://nation.marketo.com/t5/support/ct-p/Support) e forneça a Cadeia de Token da API para ativar a integração com o Demandbase.
+1. Envie um tíquete com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) e forneça a Cadeia de Token da API para ativar a integração com o Demandbase.
 
 >[!NOTE]
 >

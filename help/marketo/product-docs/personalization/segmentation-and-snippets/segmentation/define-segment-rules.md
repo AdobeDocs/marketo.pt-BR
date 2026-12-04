@@ -21,13 +21,11 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 403
-ht-degree: 3%
-
+source-wordcount: '400'
+ht-degree: 1%
 ---
-
 # Definir regras de segmento {#define-segment-rules}
 
 A definição de Regras de segmento permite categorizar suas pessoas em diferentes grupos mutuamente exclusivos.
@@ -40,7 +38,7 @@ A definição de Regras de segmento permite categorizar suas pessoas em diferent
 
    ![](assets/image2017-3-28-14-3a7-3a42.png)
 
-1. Selecione **[!UICONTROL Segmentações]** na árvore e clique em um **Segmento** específico.
+1. **[!UICONTROL Segmentações]** do Select a partir da árvore, em seguida, clique em um **Segmento** específico.
 
    ![](assets/image2017-3-28-14-3a11-3a15.png)
 
@@ -76,7 +74,7 @@ A definição de Regras de segmento permite categorizar suas pessoas em diferent
    >
    >O número total de segmentos que você pode criar em uma segmentação depende do número e do tipo de filtros usados e também da complexidade da lógica dos seus segmentos. Embora você possa criar até 100 segmentos usando campos padrão, usar outros tipos de filtros pode aumentar a complexidade e sua segmentação pode deixar de ser aprovada. Alguns exemplos são: campos personalizados, membro de lista, campos de proprietário de lead e estágios de receita.
    >
-   >Se você receber uma mensagem de erro durante a aprovação e precisar de assistência para reduzir a complexidade da segmentação, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Se você receber uma mensagem de erro durante a aprovação e precisar de assistência para reduzir a complexidade da segmentação, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/).
 
 1. Confira o painel para obter uma visão geral rápida dos segmentos em um gráfico de pizza, bem como as regras aplicadas.
 

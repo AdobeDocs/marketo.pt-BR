@@ -14,10 +14,10 @@ feature_v2:
     internal-label: Database
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '669'
-ht-degree: 4%
+source-wordcount: '666'
+ht-degree: 3%
 ---
 # Guia de configuração de admin do recurso Ações de insight de vendas {#sales-insight-actions-admin-setup-guide}
 
@@ -27,7 +27,7 @@ ht-degree: 4%
 
 >[!PREREQUISITES]
 >
->* Confirme com a Equipe de Conta da Adobe (seu Gerente de Conta) que as Ações MSI foram habilitadas para sua Conta da Marketo Engage (se você não tiver um Gerente de Conta, contate o [Suporte da Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}).
+>* Confirme com a Equipe de Conta da Adobe (seu Gerente de Conta) que as Ações MSI foram habilitadas para sua Conta da Marketo Engage (se você não tiver um Gerente de Conta, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}).
 >* A sincronização do Marketo/Salesforce deve estar configurada.
 
 <table>
@@ -75,7 +75,7 @@ ht-degree: 4%
    >
    >Se você não vir uma ID do cliente e um Segredo do cliente no cartão de Informações de integração, ative a instância de Ações convidando o primeiro usuário e verá a ID do cliente e o Segredo do cliente aparecerem.
 
-1. Clique em **Sales Insight** e depois em **Actions Config**. Selecione de uma lista de administradores do Marketo a convidar e clique em **Enviar Convite**.
+1. Clique em **Sales Insight** e depois em **Actions Config**. Select de uma lista de administradores do Marketo a convidar e clique em **Enviar Convite**.
 
    ![](assets/msi-actions-admin-guide-2.png)
 

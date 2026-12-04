@@ -23,13 +23,11 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 1391
-ht-degree: 1%
-
+source-wordcount: '1388'
+ht-degree: 0%
 ---
-
 # Perguntas frequentes sobre [!UICONTROL Performance Insights] {#performance-insights-faq}
 
 ## Qual é a definição de &quot;sucesso&quot; na guia [!UICONTROL Envolvimento]? {#what-is-the-definition-of-success-in-the-engagement-tab}
@@ -101,7 +99,7 @@ Campos Personalizados, Tipo de Oportunidade e Filtros ABM são atributos relacio
 
 ## Quero usar um campo de oportunidade personalizado do Salesforce para relatórios de receita em vez do campo padrão Valor de oportunidade do Salesforce. O MPI me permitirá fazer isso? {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-Sim. O [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) pode remapear o campo Valor da Oportunidade da Marketo para um campo personalizado de Oportunidade da Salesforce, desde que o tipo de campo seja moeda. Como o MPI aponta para o campo de valor de oportunidade do Marketo, o MPI pode usar os dados do campo de Salesforce personalizado remapeado.
+Sim. O [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/) pode remapear o campo Valor da Oportunidade da Marketo para um campo personalizado de Oportunidade da Salesforce, desde que o tipo de campo seja moeda. Como o MPI aponta para o campo de valor de oportunidade do Marketo, o MPI pode usar os dados do campo de Salesforce personalizado remapeado.
 
 >[!NOTE]
 >

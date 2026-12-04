@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1369'
-ht-degree: 2%
+source-wordcount: '1366'
+ht-degree: 1%
 ---
 # [!DNL Salesforce] Diagnóstico {#salesforce-diagnostics}
 
@@ -65,7 +65,7 @@ Parte de nossa integração [!DNL Salesforce] inclui uma página de Diagnóstico
 **Categoria:** Outro
 **Mensagem:** não pode fazer referência ao lead convertido
 **O que está acontecendo:** estamos tentando fazer logon em um cliente potencial convertido durante o Registro de Atividades Mais Recentes para Contatos e Clientes Potenciais. Também vi alguns desses para lançamentos.
-**Etapas de solução de problemas:** relate qualquer instância disso à nossa [equipe de suporte](https://nation.marketo.com/t5/Support/ct-p/Support).
+**Etapas de solução de problemas:** relate qualquer instância disso à nossa [equipe de suporte](https://experienceleague.adobe.com/support/v2/).
 
 <br> 
 
@@ -169,7 +169,7 @@ Parte de nossa integração [!DNL Salesforce] inclui uma página de Diagnóstico
 
 **Erro:** INVALID_TYPE
 **Categoria:** Acesso/Validação
-**Mensagem:** CreatedDate, (SELECT Id FROM Tasks) FROM Lead WHERE Email=&#39;emailid&#39;^ERROR at `Row:1:Column:53sObject` type &#39;Lead&#39; não tem suporte. Caso queira usar um objeto personalizado, não deixe de anexar o &quot;__c&quot; após o nome da entidade. Consulte seu WSDL ou descreva a chamada para obter os nomes apropriados
+**Mensagem:** CreatedDate, (SELECT Id FROM Tasks) FROM Lead WHERE Email=&#39;emailid&#39;^ERROR em `Row:1:Column:53sObject` tipo &#39;Lead&#39; não tem suporte. Caso queira usar um objeto personalizado, não deixe de anexar o &quot;__c&quot; após o nome da entidade. Consulte seu WSDL ou descreva a chamada para obter os nomes apropriados
 **O que está acontecendo:** estamos tentando consultar um tipo de objeto do Salesforce ao qual o usuário não tem acesso. Provavelmente, isso está relacionado ao fato de o usuário não ter o acesso correto ao Objeto principal.
 **Etapas de Solução de Problemas:** conceda acesso de Leitura e Atualização ao objeto de Cliente Potencial no Salesforce ou desative o log de emails e o log de Atividades Mais Recentes para os registros de cliente potencial.
 

@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '452'
-ht-degree: 7%
+source-wordcount: '449'
+ht-degree: 5%
 ---
 # Usar endereços IP dedicados para enviar emails {#use-your-dedicated-ip-addresses-to-send-emails}
 
@@ -51,8 +51,8 @@ Para maximizar a capacidade de entrega a longo prazo, os Consultores de capacida
 
 >[!TIP]
 >
->Mantenha seu banco de dados limpo para manter a capacidade de delivery alta. [O Adobe exige](https://www.adobe.com/br/legal/terms/aup.html) que os clientes só enviem comunicações de marketing para pessoas que aceitaram/solicitaram receber email. Não enviar e-mail não solicitado.
+>Mantenha seu banco de dados limpo para manter a capacidade de delivery alta. [O Adobe exige](https://www.adobe.com/legal/terms/aup.html) que os clientes só enviem comunicações de marketing para pessoas que aceitaram/solicitaram receber email. Não enviar e-mail não solicitado.
 
 >[!CAUTION]
 >
->Se você observar um alto número de rejeições ou qualquer outro problema, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support). Para um suporte mais focado, a fim de saber como manter um banco de dados limpo e aumentar o engajamento com seu programa, os consultores de capacidade de entrega de email da Marketo podem ser engajados em um pacote de Serviços personalizados.
+>Se você observar um alto número de rejeições ou qualquer outro problema, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/). Para um suporte mais focado, a fim de saber como manter um banco de dados limpo e aumentar o engajamento com seu programa, os consultores de capacidade de entrega de email da Marketo podem ser engajados em um pacote de Serviços personalizados.

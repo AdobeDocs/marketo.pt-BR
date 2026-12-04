@@ -25,10 +25,10 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 2%
+source-wordcount: '589'
+ht-degree: 1%
 ---
 # Práticas recomendadas para listas inteligentes {#best-practices-for-smart-lists}
 
@@ -40,7 +40,7 @@ Para facilitar o trabalho e otimizar o desempenho, as seguintes práticas recome
 >
 >**Cada usuário do Marketo Engage é diferente.** Quanto maior o banco de dados, maior será o processamento. Quanto mais atividades você armazenar, mais tempo levará para pesquisá-las.
 >
->Se estiver com lentidão, experimente as dicas abaixo. Se o problema persistir, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+>Se estiver com lentidão, experimente as dicas abaixo. Se o problema persistir, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 1. **Limitar histórico -** Os filtros de histórico (também conhecidos como filtros de atividade) estão entre as operações que consomem mais recursos e mais tempo. Se precisar usá-los, tente limitar o intervalo de datas para o mais curto possível, o que reduziria o conjunto de dados pesquisável. Além disso, os intervalos de datas não substituirão os períodos de retenção. Exemplo: se a atividade que você está consultando tiver um período de retenção de 90 dias e você escolher &quot;últimos 100 dias&quot;, somente os resultados dos últimos 90 dias serão retornados. Os períodos de retenção de atividade [podem ser encontrados aqui](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}.
 1. **Limitar Smart Lists aninhadas -** Ao criar uma nova Smart List, limite a quantidade de filtros &quot;Membro da Smart List&quot; usados. Isso é chamado de aninhamento de Smart Lists, e cada Smart List referenciada aumentará o tempo de processamento. Em vez disso, faça referência a listas estáticas ou utilize a [segmentação](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}.
