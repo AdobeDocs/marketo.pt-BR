@@ -47,13 +47,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e8a199f7105f301b7328def28ea172da00285da9
+source-git-commit: b7516e5be62107018699918237adcb7777f71777
 workflow-type: tm+mt
-source-wordcount: 1338
-ht-degree: 18%
-
+source-wordcount: '1384'
+ht-degree: 20%
 ---
-
 # Descrições de permissões de função {#descriptions-of-role-permissions}
 
 Veja abaixo uma lista de todas as permissões disponíveis que você pode atribuir às suas funções. As permissões geralmente estão associadas a áreas funcionais específicas dentro do Marketo e podem ajudar você a controlar a quais áreas e funcionalidades diferentes usuários têm acesso.
@@ -115,7 +113,10 @@ Exiba e faça alterações nas configurações na seção Minha conta do Adminis
 
 Concede aos usuários com **Somente API** **Função** acesso às APIs individuais listadas abaixo.
 
+* Acessar a API de gerenciamento de usuários
+* Ativar campanha
 * Aprovar ativos
+* Desativar campanha
 * Executar campanha
 * Atividade somente de leitura
 * Metadados de atividade somente de leitura
@@ -123,9 +124,13 @@ Concede aos usuários com **Somente API** **Função** acesso às APIs individua
 * Campanha somente de leitura
 * Empresa somente de leitura
 * Objeto personalizado somente de leitura
-* Pessoa somente leitura
+* Tipo de objeto personalizado somente de leitura
 * Conta nomeada somente de leitura
+* Lista de contas nomeadas somente de leitura
 * Oportunidade somente de leitura
+* Pessoa somente leitura
+* Métricas Somente Leitura Do Platform Insight
+* Regras de redirecionamento somente para leitura
 * Pessoa de vendas somente de leitura
 * Atividade de leitura-gravação
 * Metadados de atividade de leitura e gravação
@@ -133,10 +138,14 @@ Concede aos usuários com **Somente API** **Função** acesso às APIs individua
 * Campanha de leitura-gravação
 * Empresa de leitura-gravação
 * Objeto personalizado de leitura-gravação
-* Pessoa com leitura/gravação
 * Conta nomeada de leitura e gravação
+* Lista de contas nomeadas de leitura e gravação
 * Oportunidade de leitura-gravação
+* Pessoa com leitura/gravação
+* Regras de redirecionamento para leitura e gravação
 * Pessoa de vendas de leitura-gravação
+* Campo personalizado de esquema de leitura e gravação
+* Campo Padrão de Esquema de Leitura/Gravação
 
 ## Acessar análises {#access-analytics}
 
@@ -158,53 +167,53 @@ Concede aos usuários acesso a apresentações de calendário - permite a exibi�
 Fornece aos usuários acesso à guia Design Studio e à visualização da árvore, mas não aos detalhes.
 
 * Acessar e-mail
-   * Editar email - Concede aos usuários permissão para editar, criar e clonar emails
-      * Criar e editar emails operacionais - concede aos usuários permissão para criar e/ou editar emails operacionais. Consulte: [Tornar um email operacional](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md)
+  * Editar email - Concede aos usuários permissão para editar, criar e clonar emails
+    * Criar e editar emails operacionais - concede aos usuários permissão para criar e/ou editar emails operacionais. Consulte: [Tornar um email operacional](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md)
 
-      * Aprovar email - Permite que os usuários aprovem emails.
-      * Excluir email - Permite que os usuários excluam emails.
-      * Definir domínio de marca - Permite que os usuários trabalhem com domínios de marca. Consulte: [Adicionar outro domínio de marca](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/add-an-additional-branding-domain.md)
+    * Aprovar email - Permite que os usuários aprovem emails.
+    * Excluir email - Permite que os usuários excluam emails.
+    * Definir domínio de marca - Permite que os usuários trabalhem com domínios de marca. Consulte: [Adicionar outro domínio de marca](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/add-an-additional-branding-domain.md)
 
 * Acessar modelo de e-mail
 
-   * Aprovar modelo de e-mail
-   * Excluir modelo de e-mail
-   * Editar modelo de e-mail - Edita, crie e clone modelos de e-mail
+  * Aprovar modelo de e-mail
+  * Excluir modelo de e-mail
+  * Editar modelo de e-mail - Edita, crie e clone modelos de e-mail
 
 * Acessar formulário
 
-   * Aprovar formulário
-   * Excluir formulário
-   * Editar formulário - Editar, criar e clonar formulários
+  * Aprovar formulário
+  * Excluir formulário
+  * Editar formulário - Editar, criar e clonar formulários
 
 * Acessar imagem
 
-   * Excluir imagem
-   * Carregar imagem
+  * Excluir imagem
+  * Carregar imagem
 
 * Acessar página
 
-   * Aprovar página
-   * Excluir página de destino
-   * Editar página de aterrissagem - Editar, criar e clonar páginas de aterrissagem
+  * Aprovar página
+  * Excluir página de destino
+  * Editar página de aterrissagem - Editar, criar e clonar páginas de aterrissagem
 
 * Acessar modelo de página
 
-   * Aprovar modelo de página
-   * Excluir modelo de página
-   * Editar modelo de página de aterrissagem - Edite, crie e clone modelos de página de aterrissagem
+  * Aprovar modelo de página
+  * Excluir modelo de página
+  * Editar modelo de página de aterrissagem - Edite, crie e clone modelos de página de aterrissagem
 
 * Acessar bloco de conteúdo
 
-   * Aprovar bloco de conteúdo
-   * Excluir bloco de conteúdo
-   * Editar bloco de conteúdo
+  * Aprovar bloco de conteúdo
+  * Excluir bloco de conteúdo
+  * Editar bloco de conteúdo
 
 * Acessar aplicativo social
 
-   * Aprovar aplicativo social
-   * Excluir aplicativo social
-   * Editar aplicativo social
+  * Aprovar aplicativo social
+  * Excluir aplicativo social
+  * Editar aplicativo social
 
 ## Acessar banco de dados {#access-database}
 
@@ -212,14 +221,14 @@ Exibir o banco de dados, bem como exibir e editar listas inteligentes/estáticas
 
 * Acessar segmentação
 
-   * Aprovar segmentação
-   * Excluir segmentação
-   * Editar segmentação
+  * Aprovar segmentação
+  * Excluir segmentação
+  * Editar segmentação
 
 * Excluir pessoa
 * Criar lista
-   * Acesso para criar um ativo de lista em Atividades de banco de dados e marketing
-   * Acesso para criar um ativo de lista inteligente no banco de dados e nas atividades de marketing
+  * Acesso para criar um ativo de lista em Atividades de banco de dados e marketing
+  * Acesso para criar um ativo de lista inteligente no banco de dados e nas atividades de marketing
 * Excluir lista
 * Editar Pessoa - Impede a edição manual e a execução de etapas de fluxo único; você ainda pode editar pessoas executando campanhas com elas
 * Exportar Pessoa - Exporte planilhas das listas do banco de dados
@@ -236,15 +245,15 @@ Exiba a guia Atividades de marketing, campanhas e pastas de campanha.
 
 * Acessar mensagem de SMS
 
-   * Aprovar mensagem de SMS
-   * Excluir mensagem de SMS
-   * Editar mensagem de SMS
+  * Aprovar mensagem de SMS
+  * Excluir mensagem de SMS
+  * Editar mensagem de SMS
 
 * Acessar notificação por push
 
-   * Aprovar notificação por push
-   * Excluir notificação por push
-   * Editar notificação por push
+  * Aprovar notificação por push
+  * Excluir notificação por push
+  * Editar notificação por push
 
 * Acessar prêmios
 * Ativar campanha com gatilho
