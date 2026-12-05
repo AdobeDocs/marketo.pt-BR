@@ -28,10 +28,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '635'
-ht-degree: 41%
+source-wordcount: '632'
+ht-degree: 40%
 ---
 # Notas de versão: janeiro de 2025 {#release-notes-jan-25}
 
@@ -56,7 +56,7 @@ Os seguintes recursos se enquadram no ciclo de lançamento padrão e começarão
   </tr>
     <tr>
    <td><strong>Novo Designer de email</strong>: crie emails modernos e eficientes usando o novo Designer de email nativo no Marketo Engage. Acesse um dos modelos de email predefinidos e prontos para uso ou crie facilmente o seu próprio modelo. Use conteúdo dinâmico e acesse imagens dos serviços em nuvem da Adobe Experience Manager. Use a funcionalidade Gen-AI do Acelerador de conteúdo para criar e-mails inovadores e de alto desempenho em escala.
-   <p><img src="assets/note-icon.png" alt="ícone de nota"> OBSERVAÇÃO: para acessar o novo designer de email, sua assinatura do Marketo Engage deve ser migrada para o <a href="https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview">Adobe Identity Management System (IMS)</a>. Se a sua ainda não foi migrada e você gostaria de acelerar o processo, entre em contato com a equipe de contas da Adobe (seu gerente de conta) ou com o <a href="https://nation.marketo.com/t5/support/ct-p/Support">Suporte do Marketo</a>. Para obter acesso à funcionalidade Gen-AI do Acelerador de conteúdo, entre em contato com a equipe de conta da Adobe.</td>
+   <p><img src="assets/note-icon.png" alt="ícone de nota"> OBSERVAÇÃO: para acessar o novo designer de email, sua assinatura do Marketo Engage deve ser migrada para o <a href="https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview">Adobe Identity Management System (IMS)</a>. Se a sua ainda não foi migrada e você gostaria de acelerar o processo, entre em contato com a equipe de contas da Adobe (seu gerente de conta) ou com o <a href="https://experienceleague.adobe.com/support/v2/?lang=pt-BR">Suporte do Marketo</a>. Para obter acesso à funcionalidade Gen-AI do Acelerador de conteúdo, entre em contato com a equipe de conta da Adobe.</td>
    <td>Lançado</td>
    <td><a href="/help/marketo/product-docs/email-marketing/email-designer/overview.md">Visão geral do Designer de email</a></td>
   </tr>

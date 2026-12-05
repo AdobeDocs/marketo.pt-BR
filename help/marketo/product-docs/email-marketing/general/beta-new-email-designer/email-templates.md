@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1786'
+source-wordcount: '1783'
 ht-degree: 4%
 ---
 # Modelos de email {#email-templates}
@@ -44,7 +44,7 @@ Para um processo de design acelerado e aprimorado, é possível criar modelos de
 
 >[!PREREQUISITES]
 >
->Para acessar o novo designer de email, sua assinatura do Marketo Engage deve ser migrada para o [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se a sua ainda não foi migrada e você gostaria de acelerar o processo, entre em contato com a equipe de contas da Adobe (seu gerente de conta) ou com o [Suporte do Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+>Para acessar o novo designer de email, sua assinatura do Marketo Engage deve ser migrada para o [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se a sua ainda não foi migrada e você gostaria de acelerar o processo, entre em contato com a equipe de contas da Adobe (seu gerente de conta) ou com o [Suporte do Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR).
 
 >[!NOTE]
 >
@@ -130,7 +130,7 @@ Escolha um dos modelos prontos para uso para um head start no design do modelo d
 
 1. A guia Modelos de amostra é aberta por padrão.
 
-1. Selecione o template que deseja usar.
+1. Select o template que deseja usar.
 
    ![](assets/sample-templates-1.png)
 
@@ -160,7 +160,7 @@ Escolha um dos modelos prontos para uso para um head start no design do modelo d
 
    >[!TIP]
    >
-   >Selecione o componente de coluna n:n para definir o número de colunas de sua escolha (entre três e 10). Você também pode definir a largura de cada coluna movendo as setas abaixo dela.
+   >Select o componente de coluna n:n para definir o número de colunas de sua escolha (entre três e 10). Você também pode definir a largura de cada coluna movendo as setas abaixo dela.
 
    ![](assets/add-structure-and-content-1.png)
 
@@ -192,7 +192,7 @@ Adicione imagens armazenadas na seção [Imagens e Arquivos](/help/marketo/produ
 
    >[!NOTE]
    >
-   >Para substituir uma imagem existente, selecione-a e clique em **Selecionar um ativo** na guia Configurações à direita.
+   >Para substituir uma imagem existente, selecione-a e, em seguida, clique em **Select e ativo** na guia Configurações à direita.
 
 ### Camadas, configurações e estilos {#layers-settings-styles}
 
@@ -202,9 +202,9 @@ Abra a árvore de navegação para acessar estruturas específicas e suas coluna
 
 O exemplo abaixo descreve as etapas para ajustar o preenchimento e o alinhamento vertical dentro de um componente de estrutura composto por colunas.
 
-1. Selecione a coluna no componente de estrutura diretamente na tela ou usando a _Árvore de navegação_ exibida à esquerda.
+1. Select a coluna no componente de estrutura diretamente na tela ou usando a _Árvore de navegação_ exibida à esquerda.
 
-1. Na barra de ferramentas da coluna, clique na ferramenta _[!UICONTROL Selecionar uma coluna]_ e escolha a que deseja editar.
+1. Na barra de ferramentas da coluna, clique na ferramenta _[!UICONTROL Select a column]_ e escolha a que deseja editar.
 
    Também é possível selecioná-la na árvore de estrutura. Os parâmetros editáveis para essa coluna são exibidos nas guias _[!UICONTROL Configurações]_ e _[!UICONTROL Estilos]_ à direita.
 
@@ -219,7 +219,7 @@ O exemplo abaixo descreve as etapas para ajustar o preenchimento e o alinhamento
    * Para o **[!UICONTROL Alinhamento]**, selecione o ícone _Superior_, _Meio_ ou _Inferior_.
    * Para **[!UICONTROL Preenchimento]**, defina o preenchimento para todos os lados.
 
-     Selecione **[!UICONTROL Preenchimento diferente para cada lado]** se desejar ajustar o preenchimento. Clique no ícone _Bloquear_ para interromper a sincronização.
+     Select **[!UICONTROL Preenchimento diferente para cada lado]** se desejar ajustar o preenchimento. Clique no ícone _Bloquear_ para interromper a sincronização.
 
    * Expanda a seção **[!UICONTROL Avançado]** para definir estilos embutidos para a coluna.
 
@@ -233,7 +233,7 @@ O exemplo abaixo descreve as etapas para ajustar o preenchimento e o alinhamento
 
 Os tokens funcionam no novo editor da mesma forma que no antigo, mas o ícone é diferente. O exemplo abaixo descreve a adição de um token de nome com texto de fallback.
 
-1. Selecione o componente de texto. Coloque o cursor onde deseja que o token apareça e clique no ícone **Adicionar personalização**.
+1. Select o componente de texto. Coloque o cursor onde deseja que o token apareça e clique no ícone **Adicionar personalização**.
 
    ![](assets/personalize-content-1.png)
 
@@ -299,7 +299,7 @@ Aproveite as opções de exibição e validação de conteúdo disponíveis no e
 
   * Clique no ícone de exibição em tempo real (olho) para pré-visualização de conteúdo em todos os dispositivos.
 
-  * Selecione um dos dispositivos prontos para uso ou insira dimensões personalizadas para visualizar seu conteúdo.
+  * Select um dos dispositivos prontos para uso ou insira dimensões personalizadas para visualizar seu conteúdo.
 
 ### Mais opções {#more-options}
 
@@ -307,7 +307,7 @@ Nas opções **Mais** do editor de conteúdo, você pode realizar as seguintes a
 
 ![](assets/more-options-1.png)
 
-* **Redefinir modelo**: selecione essa opção para limpar a tela do designer de email visual em branco e reiniciar a criação de conteúdo.
+* **Redefinir modelo**: faça o Select para limpar a tela do designer de email visual para uma folha em branco e reinicie a criação de conteúdo.
 
 * **Alterar seu design**: volte para a página _Criar seu modelo_. Aqui, você pode executar qualquer ação descrita na seção [Criar seu modelo](#design-your-template).
 

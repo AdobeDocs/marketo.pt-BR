@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Data quality
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '234'
-ht-degree: 5%
+source-wordcount: '231'
+ht-degree: 2%
 ---
 # Modelos e insights {#models-and-insights}
 
@@ -34,7 +34,7 @@ Navegue até a seção **[!UICONTROL Modelos e Integridade dos Dados]** em **[!U
 
 ![Imagem 1](assets/models-and-insights-1.png)
 
-* **Status do Treinamento**: indica se seu modelo está treinando ativamente (melhorando as previsões). O treinamento ocorre automaticamente a cada duas semanas. Qualquer modelo que esteja _Processando_ pode levar até 24 horas para ser concluído. Para qualquer modelo _com falha_, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+* **Status do Treinamento**: indica se seu modelo está treinando ativamente (melhorando as previsões). O treinamento ocorre automaticamente a cada duas semanas. Qualquer modelo que esteja _Processando_ pode levar até 24 horas para ser concluído. Para qualquer modelo _com falha_, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
 * **Status da Pontuação**: indica se o modelo está calculando previsões ativamente (porcentagens de probabilidade) para membros do programa.
 * **Desempenho**: categorização da integridade do seu modelo com base na Integridade dos Dados e na Qualidade dos Dados (veja abaixo).
 * **Integridade dos Dados**: porcentagem de atributos de dados que estão presentes/completos.

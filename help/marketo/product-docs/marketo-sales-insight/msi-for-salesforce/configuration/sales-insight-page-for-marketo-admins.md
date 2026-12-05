@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '416'
-ht-degree: 3%
+source-wordcount: '413'
+ht-degree: 2%
 ---
 # Página [!DNL Sales Insight] para administradores do Marketo {#sales-insight-page-for-marketo-admins}
 
@@ -58,11 +58,11 @@ Por padrão, [!DNL Marketo Sales Insight] usa o campo Pontuação de lead para c
 
    ![](assets/five.png)
 
-1. Selecione o campo que deseja usar para estrelas.
+1. Select o campo que deseja usar para estrelas.
 
    ![](assets/six.png)
 
-1. Selecione o campo que deseja usar para as chamas.
+1. Select o campo que você deseja usar para chamas.
 
    ![](assets/seven.png)
 
@@ -101,7 +101,7 @@ Quando habilitado, os usuários do MSI podem exibir seu Feed de cliente em poten
 
 **Expiração do token:**
 
-A expiração do token é controlada no Gerenciador de recursos. Para habilitá-lo/desabilitá-lo, entre em contato com o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support). Quando ativado, todos os tokens do Marketo expiram em 10 minutos. Quando desativados, os tokens do Marketo não expiram.
+A expiração do token é controlada no Gerenciador de recursos. Para habilitá-lo/desabilitá-lo, entre em contato com o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR). Quando ativado, todos os tokens do Marketo expiram em 10 minutos. Quando desativados, os tokens do Marketo não expiram.
 
 Os tokens gerados antes da ativação da Expiração do token não terão um tempo de expiração para validação, portanto, não expirarão mesmo se o recurso estiver ativado no momento.
 

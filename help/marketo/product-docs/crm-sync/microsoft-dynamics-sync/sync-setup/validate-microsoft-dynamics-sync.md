@@ -17,16 +17,16 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '267'
-ht-degree: 2%
+source-wordcount: '264'
+ht-degree: 0%
 ---
 # Validar a sincronização de [!DNL Microsoft Dynamics] {#validate-microsoft-dynamics-sync}
 
 >[!CAUTION]
 >
->Se a Autenticação Multifator (MFA) estiver habilitada para a Sincronização do [!DNL Dynamics], você deverá desabilitá-la para que o [!DNL Dynamics] seja sincronizado corretamente com o Marketo. Para obter mais informações, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+>Se a Autenticação Multifator (MFA) estiver habilitada para a Sincronização do [!DNL Dynamics], você deverá desabilitá-la para que o [!DNL Dynamics] seja sincronizado corretamente com o Marketo. Para obter mais informações, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR).
 
 ## Executar Validar sincronização no Marketo {#run-validate-sync-in-marketo}
 

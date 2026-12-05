@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7480399d10794264471d53430c733147060664e0
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1153'
+source-wordcount: '1147'
 ht-degree: 1%
 ---
 # Métricas de lista de pendências de sincronização do Salesforce  {#salesforce-sync-backlog-metrics}
@@ -32,7 +32,7 @@ O backlog de sincronização é o nome usado para a sincronização pendente de 
 
    ![](assets/salesforce-sync-backlog-metrics-1.png)
 
-1. Selecione **Salesforce**.
+1. Select **Salesforce**.
 
    ![](assets/salesforce-sync-backlog-metrics-2.png)
 
@@ -103,9 +103,9 @@ Quando uma grande quantidade de atualizações é feita (como a partir de uma al
 
 ## Práticas recomendadas para gerenciar registros pendentes de sincronização {#best-practices}
 
-**Campos visíveis para o Usuário de Sincronização**: verifique se os campos visíveis para sincronização são apenas aqueles que precisam ser sincronizados e têm valor para esforços de marketing. Qualquer atualização em um registro no Salesforce que atualize o carimbo de data e hora da última modificação enfileirará um registro no backlog de sincronização, e a sincronização de campos desnecessários poderá retardar campos mais importantes em sincronização. Se os campos desnecessários estiverem ocultos do usuário de sincronização, as atualizações nesses campos resultarão em um salto muito mais rápido do que uma atualização. Trabalhe com seu administrador do Salesforce para [analisar as práticas recomendadas](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-general-27/best-practices-for-determining-which-fields-to-sync-with-marketo-161224?profile.language=pt&lang=pt){target="_blank"} e atualizar quais campos estarão visíveis para o usuário do Marketo Sync.
+**Campos visíveis para o Usuário de Sincronização**: verifique se os campos visíveis para sincronização são apenas aqueles que precisam ser sincronizados e têm valor para esforços de marketing. Qualquer atualização em um registro no Salesforce que atualize o carimbo de data e hora da última modificação enfileirará um registro no backlog de sincronização, e a sincronização de campos desnecessários poderá retardar campos mais importantes em sincronização. Se os campos desnecessários estiverem ocultos do usuário de sincronização, as atualizações nesses campos resultarão em um salto muito mais rápido do que uma atualização. Trabalhe com seu administrador do Salesforce para [analisar as práticas recomendadas](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-general-27/best-practices-for-determining-which-fields-to-sync-with-marketo-161224?lang=pt){target="_blank"} e atualizar quais campos estarão visíveis para o usuário do Marketo Sync.
 
-**Ocultar ou filtrar registros desnecessários**: se um registro não for comercializável, poderá estar desperdiçando recursos de sincronização. Se o usuário de sincronização não conseguir vê-la, então não desperdiçará recursos tentando sincronizá-la. O [Suporte do Marketo Engage](https://nation.marketo.com/t5/support/ct-p/Support#_blank){target="_blank"} pode ajudar a configurar um filtro de sincronização para impedir que os registros sejam sincronizados com base em critérios adicionais. Mais informações sobre como configurar um Filtro de Sincronização Personalizado [podem ser encontradas aqui](https://nation.marketo.com/t5/product-blogs/instructions-for-creating-a-custom-sync-rule/ba-p/242758){target="_blank"}. É altamente recomendável usar campos de índice no Salesforce (entre em contato com a salesforce para obter mais informações).
+**Ocultar ou filtrar registros desnecessários**: se um registro não for comercializável, poderá estar desperdiçando recursos de sincronização. Se o usuário de sincronização não conseguir vê-la, então não desperdiçará recursos tentando sincronizá-la. O [Suporte do Marketo Engage](https://experienceleague.adobe.com/support/v2/?lang=pt-BR#_blank){target="_blank"} pode ajudar a configurar um filtro de sincronização para impedir que os registros sejam sincronizados com base em critérios adicionais. Mais informações sobre como configurar um Filtro de Sincronização Personalizado [podem ser encontradas aqui](https://nation.marketo.com/t5/product-blogs/instructions-for-creating-a-custom-sync-rule/ba-p/242758){target="_blank"}. É altamente recomendável usar campos de índice no Salesforce (entre em contato com a salesforce para obter mais informações).
 
 **Agendar atualizações em massa durante horas não críticas**: revise seus padrões de sincronização de dados para identificar períodos não críticos. Verifique se as atualizações em massa podem ser agendadas nesses períodos não críticos, se possível.
 
@@ -117,4 +117,4 @@ Quando uma grande quantidade de atualizações é feita (como a partir de uma al
 
 **Revisar erros de sincronização**: a manipulação de exceções pode retardar a sincronização. A revisão das notificações do usuário e a resolução de erros podem melhorar a integridade da sincronização.
 
-**Contate o Suporte**: se você estiver seguindo todas as práticas recomendadas acima e ainda estiver com listas de pendências significativas, contate o [Suporte da Marketo Engage](https://nation.marketo.com/t5/support/ct-p/Support#_blank){target="_blank"}.
+**Contate o Suporte**: se você estiver seguindo todas as práticas recomendadas acima e ainda estiver com listas de pendências significativas, contate o [Suporte da Marketo Engage](https://experienceleague.adobe.com/support/v2/?lang=pt-BR#_blank){target="_blank"}.

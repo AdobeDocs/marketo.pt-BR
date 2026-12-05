@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '2192'
-ht-degree: 83%
+source-wordcount: '2186'
+ht-degree: 82%
 ---
 # Configurar protocolos do Marketo Engage{#configure-protocols-for-marketo-engage}
 
@@ -85,7 +85,7 @@ Por exemplo:
 
 Notifique a equipe de marketing quando concluir esse processo.
 
-`4` **Entre em contato com o [Suporte da Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} para iniciar o processo de provisionamento de um certificado SSL.**
+`4` **Entre em contato com o [Suporte da Adobe](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"} para iniciar o processo de provisionamento de um certificado SSL.**
 
 Esse processo pode levar até 3 dias úteis para ser concluído.
 
@@ -295,7 +295,7 @@ Há dois tipos de alinhamento para o DMARC — alinhamento DKIM e alinhamento SP
 
   * Configurar o DMARC para o domínio Return-Path com marca
 
-* Se você estiver enviando emails da Marketo Engage por meio de um IP dedicado e ainda não tiver implementado um caminho de retorno com marca, ou se não tiver certeza se já implementou, abra um tíquete com o [Suporte da Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* Se você estiver enviando emails da Marketo Engage por meio de um IP dedicado e ainda não tiver implementado um caminho de retorno com marca, ou se não tiver certeza se já implementou, abra um tíquete com o [Suporte da Adobe](https://experienceleague.adobe.com/support/v2/?lang=pt-BR){target="_blank"}.
 
 * Se você estiver enviando emails do Marketo Engage por meio de um pool compartilhado de IPs, poderá ver se está qualificado para IPs Confiáveis ao [aplicar aqui](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}. O return-path com marca é oferecido gratuitamente para quem envia emails de IPs confiáveis do Marketo Engage. Se aprovado para este programa, entre em contato com o Suporte da Adobe para configurar o return-path com marca.
 

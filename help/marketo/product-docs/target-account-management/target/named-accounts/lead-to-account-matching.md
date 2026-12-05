@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 4%
+source-wordcount: '509'
+ht-degree: 1%
 ---
 # Correspondência entre leads e contas {#lead-to-account-matching}
 
@@ -58,11 +58,11 @@ Como a correspondência entre lead e conta do Marketo é um recurso interno do [
 
 >[!NOTE]
 >
->Se você usar LeanData no Salesforce para fazer a correspondência entre lead e conta, a Marketo terá uma integração que sincronizará essas correspondências com a sua instância do Marketo. Para habilitar esse recurso, contate o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support). Saiba como configurar o LeanData abaixo.
+>Se você usar LeanData no Salesforce para fazer a correspondência entre lead e conta, a Marketo terá uma integração que sincronizará essas correspondências com a sua instância do Marketo. Para habilitar esse recurso, contate o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR). Saiba como configurar o LeanData abaixo.
 
 ## Utilização de LeanData para correspondência entre lead e conta {#using-leandata-for-lead-to-account-matching}
 
-Depois que o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) tiver habilitado o LeanData para sua conta, siga as etapas abaixo para configurá-lo.
+Depois que o [Suporte da Marketo](https://experienceleague.adobe.com/support/v2/?lang=pt-BR) tiver habilitado o LeanData para sua conta, siga as etapas abaixo para configurá-lo.
 
 1. No Salesforce, clique em **[!UICONTROL Início da Instalação]** na navegação à esquerda.
 
@@ -70,7 +70,7 @@ Depois que o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Sup
 
 1. Localize e selecione o perfil **Marketo Sync**.
 
-1. Role para baixo até a seção Segurança de nível de campo e localize o objeto de cliente potencial. Selecione **[!UICONTROL Exibir]**.
+1. Role para baixo até a seção Segurança de nível de campo e localize o objeto de cliente potencial. Select **[!UICONTROL Exibir]**.
 
 1. Para o nome do campo &quot;Conta com Correspondência do Relatório&quot;, verifique se a caixa de seleção na coluna **[!UICONTROL Acesso de Leitura]** está marcada.
 
@@ -78,7 +78,7 @@ Depois que o [Suporte da Marketo](https://nation.marketo.com/t5/Support/ct-p/Sup
 
    ![](assets/lead-to-account-matching-1.png)
 
-1. Selecione **[!UICONTROL Gerenciamento de campos]**.
+1. **[!UICONTROL Gerenciamento de Campos]** do Select.
 
    ![](assets/lead-to-account-matching-2.png)
 
