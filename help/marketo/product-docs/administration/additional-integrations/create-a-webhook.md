@@ -21,9 +21,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: ad29d8756575ff30997e6bfcf65409e60058e8a6
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '226'
 ht-degree: 0%
 ---
 # Criar um [!DNL Webhook] {#create-a-webhook}
@@ -32,19 +32,15 @@ Use o [!DNL Webhooks] para aproveitar os serviços Web de terceiros para enviar 
 
 1. Em Meu Marketo, clique em **[!UICONTROL Administrador]**.
 
-   ![](assets/create-a-webhook-1.png)
-
 1. Clique em **[!UICONTROL Webhooks]**.
 
-   ![](assets/create-a-webhook-2.png)
+   ![](assets/create-a-webhook-1.png)
 
 1. Clique em **[!UICONTROL Novo Webhook]**.
 
-   ![](assets/create-a-webhook-3.png)
+   ![](assets/create-a-webhook-2.png)
 
 1. Nomeie e configure seu [!DNL Webhook].
-
-   ![](assets/create-a-webhook-4.png)
 
    >[!NOTE]
    >
@@ -56,14 +52,14 @@ Use o [!DNL Webhooks] para aproveitar os serviços Web de terceiros para enviar 
 
    * **[!UICONTROL Solicitar Codificação de Token]**: se os valores de token incluírem caracteres especiais (como um E comercial, &quot;&amp;&quot;), indique o formato da sua solicitação (**JSON** ou **Form/Url**).
 
-   * **[!UICONTROL Tipo de resposta]**: selecione o formato da resposta recebida do serviço (**JSON** ou **XML**).
+   * **[!UICONTROL Tipo de resposta]**: Select o formato da resposta recebida do serviço (**JSON** ou **XML**).
 
-   * **[!UICONTROL Tipo de Solicitação]**: Selecione o método HTTP a ser usado (DELETE, GET, PATCH, POST, PUT).
+   * **[!UICONTROL Tipo de Solicitação]**: Select o método HTTP a ser usado (DELETE, GET, PATCH, POST, PUT).
 
-1. Clique em **[!UICONTROL Criar]**.
+1. Quando seu Webhook estiver configurado, clique em **[!UICONTROL Criar]**.
 
-   ![](assets/create-a-webhook-5.png)
+   ![](assets/create-a-webhook-3.png)
 
 >[!NOTE]
 >
->Saiba mais no aprofundamento de [[!DNL Webhooks]](https://experienceleague.adobe.com/pt-br/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}.
+>Saiba mais no aprofundamento de [[!DNL Webhooks]](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}.
