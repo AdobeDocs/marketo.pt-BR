@@ -255,7 +255,7 @@ Estamos fornecendo a Exibição de Detalhes do Modelo de Email no [!UICONTROL De
 * **Acesso ampliado à API para assinaturas habilitadas para CRM**: estamos expandindo o acesso à API para assinaturas com sincronização de CRM habilitada para permitir que os usuários recuperem Empresas, Oportunidades e Vendedores da Marketo Engage.
 * **Suporte para tipos de dados &quot;ocultos&quot; no Forms**: fornece a capacidade de gerenciar campos de formulário ocultos por meio da API.
 * **Suporte a Vários Valores de Comparação para isNot Form via Regras**: gerencie a visibilidade dos campos de formulário com base no fato de o valor de outro campo não ser um dos valores de uma determinada lista.
-* **Permitir configuração de Valores de Exibição e Enviados em Listas de Seleção Separadamente**: Defina separadamente o valor de exibição e o valor de envio em um campo. Por exemplo, mostrar o nome de um hotel, mas enviar uma ID interna para o back-end.
+* **Permitir configuração de Exibição e Valores Enviados em Listas do Select Separadamente**: Defina o valor de exibição e o valor enviado em um campo separadamente. Por exemplo, mostrar o nome de um hotel, mas enviar uma ID interna para o back-end.
 * **Permitir Configuração de Desabilitar Rastreamento Aberto em Criar ou Atualizar Email**: criar um email com rastreamento aberto desabilitado.
 
 ## Anúncios
@@ -298,8 +298,8 @@ Os recursos a seguir serão lançados em **24 de junho de 2022**, com uma implan
 
 **Novos Modos de Exibição de Alternância**: os modos de exibição abaixo agora estão disponíveis na Experiência da Próxima Geração:
 
-* [Exibição de detalhes do email](https://experienceleague.adobe.com/pt-br/docs/marketo/using/home?lang=pt-BR){target="_blank"}
-* [Exibição da lista de emails](https://experienceleague.adobe.com/pt-br/docs/marketo/using/home?lang=pt-BR){target="_blank"}
+* [Exibição de detalhes do email](https://experienceleague.adobe.com/en/docs/marketo/using/home?lang=pt-BR){target="_blank"}
+* [Exibição da lista de emails](https://experienceleague.adobe.com/en/docs/marketo/using/home?lang=pt-BR){target="_blank"}
 
 ## Automação de experiência
 
@@ -363,7 +363,7 @@ Os recursos a seguir iniciaram uma implantação em fases em **26 de agosto de 2
 
 * **Exibir a Hierarquia de Pastas da Pasta de Destino na Caixa de Diálogo de Movimentação**: a exibição da hierarquia de pastas para cada pasta facilita a movimentação de ativos e reduz a probabilidade de colocá-los na pasta errada.
 
-* **[Screens Atualizado na Experiência da Próxima Geração](https://experienceleague.adobe.com/pt-br/docs/marketo/using/home?lang=pt-BR){target="_blank"}**: estamos fornecendo telas adicionais e atualizadas na experiência da próxima geração, que oferecem um design atualizado e melhorias de usabilidade acessíveis através do switch de alternância:
+* **[Screens Atualizado na Experiência da Próxima Geração](https://experienceleague.adobe.com/en/docs/marketo/using/home?lang=pt-BR){target="_blank"}**: estamos fornecendo telas adicionais e atualizadas na experiência da próxima geração, que oferecem um design atualizado e melhorias de usabilidade acessíveis através do switch de alternância:
 
   * Detalhes do trecho
   * Detalhes de &quot;Imagens e arquivos&quot;
@@ -466,7 +466,7 @@ Os seguintes recursos se enquadram no ciclo de lançamento padrão e começarão
   </tr>
   <tr>
    <td>Lançado</td>
-   <td><a href="https://experienceleague.adobe.com/pt-br/docs/marketo/using/home?lang=pt-BR">Botão de alternância</a></td>
+   <td><a href="https://experienceleague.adobe.com/en/docs/marketo/using/home?lang=pt-BR">Botão de alternância</a></td>
   </tr>
   </tbody>
 </table>
