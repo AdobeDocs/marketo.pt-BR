@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 247
+source-wordcount: '247'
 ht-degree: 6%
-
 ---
-
 # Configurar o mapeamento da organização da Adobe {#set-up-adobe-organization-mapping}
 
 Para sincronizar com aplicativos do Adobe, como o Audience Manager, o conector B2B CDP Marketo, [!DNL Dynamic Chat] etc., primeiro você deve inserir suas credenciais da Organização IMS da Adobe no Marketo Engage.
@@ -67,4 +65,4 @@ Para sincronizar com aplicativos do Adobe, como o Audience Manager, o conector B
 
 1. Se você _não_ já estiver conectado, um pop-up será exibido em uma nova guia ou janela. Fazer logon na organização da Adobe (essa ação valida o acesso à organização).
 
-Agora você pode [compartilhar dados de público-alvo](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} com a Adobe Experience Cloud ou [sincronizar um público-alvo](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"} dela.
+Agora você pode [compartilhar dados de público-alvo](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} ou [sincronizar um público-alvo](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"} da Adobe Experience Cloud.

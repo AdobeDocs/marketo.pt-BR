@@ -11,11 +11,9 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: 2cfe050fe4844f44815b9842cffafa4c1eb37c13
 workflow-type: tm+mt
-source-wordcount: 268
+source-wordcount: '268'
 ht-degree: 1%
-
 ---
-
 # Gerenciamento de privacidade {#privacy-management}
 
 O Marketo Engage oferece um conjunto de ferramentas para ajudar você a cumprir as regras de privacidade.

@@ -11,11 +11,9 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 371
+source-wordcount: '371'
 ht-degree: 21%
-
 ---
-
 # Solicitações de privacidade {#privacy-requests}
 
 Este documento fornece uma visão geral do gerenciamento de solicitações individuais de privacidade de dados que você pode enviar para o Marketo Engage por meio da interface do usuário do Privacy Service e da API do Privacy Service.
@@ -28,7 +26,7 @@ Este documento fornece uma visão geral do gerenciamento de solicitações indiv
 >
 >**-ou-**
 >
->* Usuários do Marketo Engage que utilizam outro produto Experience Cloud já presente no Adobe Identity Management System (por exemplo, RT-CDP, edições B2B e B2P, Audience Manager).
+>* Usuários do Marketo Engage que utilizam outro produto da Experience Cloud que já está no Sistema Adobe Identity Management (por exemplo, RT-CDP, edições B2B e B2P, Audience Manager).
 
 Você pode enviar solicitações individuais para acessar e excluir dados do consumidor do Marketo Engage de duas maneiras:
 
@@ -44,7 +42,7 @@ Para fazer solicitações de Acesso e Exclusão de dados para o Marketo Engage, 
 1. Identificar o seguinte:
 
    a) ID organizacional IMS<br/>
-b) Endereço de email da pessoa sobre a qual você deseja agir
+   b) Endereço de email da pessoa sobre a qual você deseja agir
 
    Uma ID de organização IMS é uma string de 24 caracteres alfanuméricos anexada com @AdobeOrg. Se a sua equipe de marketing ou o administrador interno do sistema da Adobe não souber a ID de organização IMS, entre em contato com o Suporte da Adobe em `gdprsupport@adobe.com`. Você precisará da ID de organização IMS para enviar solicitações à API de privacidade.
 
@@ -61,9 +59,9 @@ b) Endereço de email da pessoa sobre a qual você deseja agir
 
 * &quot;ação&quot;: **acessar** ou **excluir**
 * &quot;userIDs&quot;
-   * &quot;namespace&quot;: **Email**
-   * &quot;type&quot;: **standard**
-   * &quot;value&quot;: `<Data Subject's Email Address>`
+  * &quot;namespace&quot;: **Email**
+  * &quot;type&quot;: **standard**
+  * &quot;value&quot;: `<Data Subject's Email Address>`
 
 &quot;include&quot;:
 

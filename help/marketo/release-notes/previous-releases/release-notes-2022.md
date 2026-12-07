@@ -255,7 +255,7 @@ Estamos fornecendo a Exibição de Detalhes do Modelo de Email no [!UICONTROL De
 * **Acesso ampliado à API para assinaturas habilitadas para CRM**: estamos expandindo o acesso à API para assinaturas com sincronização de CRM habilitada para permitir que os usuários recuperem Empresas, Oportunidades e Vendedores da Marketo Engage.
 * **Suporte para tipos de dados &quot;ocultos&quot; no Forms**: fornece a capacidade de gerenciar campos de formulário ocultos por meio da API.
 * **Suporte a Vários Valores de Comparação para isNot Form via Regras**: gerencie a visibilidade dos campos de formulário com base no fato de o valor de outro campo não ser um dos valores de uma determinada lista.
-* **Permitir configuração de Valores de Exibição e Enviados em Listas de Seleção Separadamente**: Defina separadamente o valor de exibição e o valor de envio em um campo. Por exemplo, mostrar o nome de um hotel, mas enviar uma ID interna para o back-end.
+* **Permitir configuração de Exibição e Valores Enviados em Listas do Select Separadamente**: Defina o valor de exibição e o valor enviado em um campo separadamente. Por exemplo, mostrar o nome de um hotel, mas enviar uma ID interna para o back-end.
 * **Permitir Configuração de Desabilitar Rastreamento Aberto em Criar ou Atualizar Email**: criar um email com rastreamento aberto desabilitado.
 
 ## Anúncios

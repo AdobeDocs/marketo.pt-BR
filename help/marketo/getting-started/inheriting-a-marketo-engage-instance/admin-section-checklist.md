@@ -260,7 +260,7 @@ As listas de verificação abaixo (listas de verificação subsequentes vinculad
    <br/> Clique em <a href="/help/marketo/product-docs/administration/field-management/export-a-list-of-all-marketo-api-field-names.md" target="_blank">Exportar nomes de campos</a> para revisar uma lista de campos, campos personalizados e seus nomes de API.</li>
 <li>Quantos <a href="/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md" target="_blank">campos personalizados</a> há?</li>
 <li>Quantos campos estão sendo usados?
-<br/> Selecione <a href="/help/marketo/product-docs/administration/field-management/export-used-by-data-for-a-field.md" target="_blank">Exportar Usado por</a> no menu suspenso Ações de Campo para revisar ativos relacionados de um campo.</li>
+<br/> Select <a href="/help/marketo/product-docs/administration/field-management/export-used-by-data-for-a-field.md" target="_blank">Exportação Usada por</a> no menu suspenso Ações de Campo para revisar ativos relacionados de um campo.</li>
 <li>Quantos campos são sincronizados entre o Marketo Engage e o CRM?</li>
 <li>Os campos do CRM estão sincronizados com os objetos apropriados?</li>
 <li>Existe um <a href="/help/marketo/product-docs/administration/settings/creating-a-custom-tab-for-the-person-detail-page.md" target="_blank">conjunto de exibições personalizado</a> para detalhes da pessoa? Deveria haver?</li>
