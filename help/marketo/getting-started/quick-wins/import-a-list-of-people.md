@@ -132,13 +132,13 @@ Neste tutorial, saiba como importar pessoas de um arquivo de planilha para o Mar
 
    >[!TIP]
    >
-   >Os cabeçalhos de coluna devem sempre corresponder exatamente ao campo (maiúsculas de minúsculas são diferenciadas) para obter os melhores resultados de mapeamento automático. Se você estiver usando campos personalizados e não os vir na lista suspensa, volte e [crie-os](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md){target="_blank"} para que eles se tornem opções.
+   >Os cabeçalhos de coluna devem sempre corresponder exatamente ao campo (diferenciar maiúsculas de minúsculas) para obter os melhores resultados de mapeamento automático. Se você estiver usando campos personalizados e não os vir na lista suspensa, volte e [crie-os](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md){target="_blank"} para que eles se tornem opções.
 
    >[!NOTE]
    >
    >Se houver campos que você não queira importar, selecione **Ignorar** no menu suspenso Campo do Marketo.
 
-1. Se você tiver [Partições de pessoa](https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/administration/workspaces-and-person-partitions/understanding-workspaces-and-person-partitions#person-partitions){target="_blank"} configuradas, selecione a desejada aqui. Selecione **Meu programa de feira de negócios** como o **[!UICONTROL Programa de aquisição]** e clique em **[!UICONTROL Importar]**.
+1. Se você tiver [Partições de pessoa](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/workspaces-and-person-partitions/understanding-workspaces-and-person-partitions#person-partitions){target="_blank"} configuradas, selecione a desejada aqui. Selecione **Meu programa de feira de negócios** como o **[!UICONTROL Programa de aquisição]** e clique em **[!UICONTROL Importar]**.
 
    ![](assets/import-a-list-of-people-13-new.png)
 

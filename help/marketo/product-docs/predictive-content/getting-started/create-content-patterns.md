@@ -32,7 +32,7 @@ Quando você define padrões de conteúdo, o conteúdo é descoberto automaticam
 
    ![](assets/content-settings-create-patterns-hand.png)
 
-1. Adicione a extensão de URL do domínio onde a página da Web existe. Selecione a categoria (por exemplo, [!UICONTROL Blog], [!UICONTROL Artigo], [!UICONTROL Data Sheet], [!UICONTROL Press Release]).
+1. Adicione a extensão de URL do domínio onde a página da Web existe. Select a categoria (por exemplo, [!UICONTROL Blog], [!UICONTROL Artigo], [!UICONTROL Data Sheet], [!UICONTROL Press Release]).
 
    ![](assets/content-settings-create-content-patterns-dm-hands.png)
 

@@ -31,11 +31,11 @@ Um URL do Target está localizado na página Definir campanha e define o URL ou 
 
    ![](assets/web-campaigns-hand-5.jpg)
 
-1. Selecione **[!UICONTROL Criar Nova Campanha Da Web]**.
+1. Select **[!UICONTROL Criar Nova Campanha Web]**.
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Adicione um **[!UICONTROL Nome da campanha]**. Selecione um **[!UICONTROL Segmento de Destino]**. Adicionar **[!UICONTROL URL de Destino]**.
+1. Adicione um **[!UICONTROL Nome da campanha]**. Select um **[!UICONTROL Segmento de Destino]**. Adicionar **[!UICONTROL URL de Destino]**.
 
    ![](assets/set-web-campaign-hands.jpg)
 
@@ -76,11 +76,11 @@ Clicar no ícone de adição (![—](assets/image2015-2-18-8-3a40-3a59.png)) abr
 
    ![](assets/web-campaigns-hand-5.jpg)
 
-1. Selecione **[!UICONTROL Criar Nova Campanha Da Web]**.
+1. Select **[!UICONTROL Criar Nova Campanha Web]**.
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Adicione um **[!UICONTROL Nome da campanha]**. Selecione um **[!UICONTROL Segmento de Destino]**. Adicionar **[!UICONTROL URL de Destino]**.
+1. Adicione um **[!UICONTROL Nome da campanha]**. Select um **[!UICONTROL Segmento de Destino]**. Adicionar **[!UICONTROL URL de Destino]**.
 
    >[!NOTE]
    >

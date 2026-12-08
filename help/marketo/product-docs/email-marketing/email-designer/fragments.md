@@ -74,7 +74,7 @@ Use a barra de pesquisa para localizar um fragmento por nome. Clique no ícone _
 
 Personalize as colunas que deseja exibir na tabela clicando no ícone _Personalizar tabela_ ( ![Ícone Personalizar tabela](assets/icon-column-settings.svg) ) na parte superior direita.
 
-Selecione as colunas desejadas e clique em **[!UICONTROL Aplicar]**.
+Select as colunas desejadas e clique em **[!UICONTROL Aplicar]**.
 
 ![Personalizar modal da tabela](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
 
@@ -301,9 +301,9 @@ Ao criar/editar um modelo de email ou de email no editor de conteúdo visual, vo
 
 1. Para salvar o conteúdo como um fragmento, clique em **[!UICONTROL Mais]** e escolha **[!UICONTROL Salvar como fragmento]**.
 
-1. Selecione os diferentes elementos a serem incluídos no fragmento.
+1. Select os diferentes elementos a serem incluídos no fragmento.
 
-   Selecione várias estruturas mantendo pressionado o botão Shift ou Control.
+   Select com várias estruturas pressionando o botão Shift ou Control.
 
    Você só pode selecionar estruturas adjacentes entre si.
 
