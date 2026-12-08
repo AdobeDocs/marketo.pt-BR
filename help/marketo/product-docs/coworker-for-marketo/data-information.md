@@ -69,7 +69,7 @@ Além dos listados, considere usar o CX Enterprise Coworker for Marketo Engage p
 
 **Qualificação:** o provisionamento é limitado aos usuários do Marketo Engage que concordaram com os [termos principais da Gen-AI e os termos complementares](https://www.adobe.com/legal/terms/enterprise-licensing/genai-ww.html){target="_blank"}.
 
-**Modelo de implantação:** a implantação avança por meio da Alpha e da Private Beta antes de uma expansão mais ampla da Beta Pública e, por fim, da Disponibilidade Geral.
+**Modelo de implantação:** a implantação avança por meio da Alpha e da Private beta antes de uma expansão mais ampla da Beta Pública e, por fim, da Disponibilidade Geral.
 
 **Escopo geográfico:** a versão inicial destina-se a usuários globais do Marketo Engage, excluindo a China continental.
 
