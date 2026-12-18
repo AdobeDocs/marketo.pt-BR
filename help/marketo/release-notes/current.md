@@ -26,7 +26,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
 source-wordcount: '604'
 ht-degree: 9%
@@ -49,7 +49,7 @@ Os recursos a seguir se enquadram no ciclo de lançamento padrão e começarão 
    <th style="width:25%">Documentação</th>
   </tr>
   <tr>
-   <td><strong>Rastreamento de email no nível da pessoa</strong>: as Substituições de Rastreamento de email no nível da pessoa permitem controlar a abertura de emails e o rastreamento de cliques de uma pessoa individual; oferecendo suporte aos requisitos de consentimento e privacidade.</td>
+   <td><strong>Rastreamento de email no nível da pessoa</strong>: as Substituições de Rastreamento de email no nível da pessoa permitem controlar a abertura de emails e o rastreamento de cliques de uma pessoa individual, oferecendo suporte aos requisitos de consentimento e privacidade.</td>
    <td>Lançado</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">Rastreamento de email no nível da pessoa</a></td>
   </tr>
