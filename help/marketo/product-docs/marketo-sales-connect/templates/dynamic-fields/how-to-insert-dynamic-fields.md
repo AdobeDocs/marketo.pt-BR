@@ -13,18 +13,18 @@ feature_v2:
     internal-label: Templates
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: f8f9d0bc881c93c43ff736d1e5434f67c5432a70
 workflow-type: tm+mt
-source-wordcount: '246'
+source-wordcount: '238'
 ht-degree: 4%
 ---
 # Como inserir campos dinâmicos {#how-to-insert-dynamic-fields}
 
-Permitimos que você personalize seus modelos de email com atributos predefinidos como `{{first_name}}` ou `{{company}}`. Esses campos permitem enviar um email para vários contatos e preencher automaticamente esses campos sem precisar digitá-los separadamente para cada contato.
+Permitimos que você personalize seus modelos de email com atributos predefinidos como `{{first_name}}` ou `{{company}}`. Esses campos permitem personalizar emails para vários contatos sem inserir manualmente as informações de cada contato.
 
 >[!TIP]
 >
->Os campos &quot;first_name&quot; e &quot;company&quot; são os únicos campos que serão exibidos para [!DNL Sales Connect] e [!DNL Salesforce]. Isso significa que, se um contato não existir no [aplicativo Web](https://toutapp.com/login), procuraremos em [!DNL Salesforce] se é possível encontrar um registro de contato/cliente potencial com um endereço de email correspondente. Em seguida, usamos as informações desse registro para preencher o campo.
+>Os campos &quot;first_name&quot;, &quot;last_name&quot;, &quot;name&quot; e &quot;company&quot; serão verificados no Sales Connect e no Salesforce. Se um desses campos estiver em branco para um contato no [aplicativo Web](https://toutapp.com/login), procuraremos em [!DNL Salesforce] um contato ou cliente potencial com um endereço de email correspondente e usaremos o valor desse registro. Em seguida, usamos as informações desse registro para preencher o campo.
 
 ## Inserir um campo dinâmico em um modelo {#insert-a-dynamic-field-into-a-template}
 
@@ -36,8 +36,8 @@ Permitimos que você personalize seus modelos de email com atributos predefinido
    >
    >Ao enviar por email contatos que existem no [!DNL Sales Connect], você pode usar os campos dinâmicos básicos. Eles extrairão diretamente do contato.
 
-Se você estiver enviando emails para contatos existentes no [!DNL Salesforce], poderá aproveitar os campos dinâmicos do [!DNL Salesforce]. Todos eles começam com &quot;sfdc&quot;. Desde que você tenha uma conexão com [!DNL Salesforce], esses campos chamarão diretamente o cliente potencial/contato em [!DNL Salesforce] para preencher as informações no modelo.
+Se você estiver enviando emails para contatos existentes no [!DNL Salesforce], poderá aproveitar os campos dinâmicos do [!DNL Salesforce]. Todos eles começam com &quot;sfdc&quot;. Desde que você tenha uma conexão com [!DNL Salesforce], esses campos extrairão informações diretamente do cliente potencial ou contato em [!DNL Salesforce] para preencher as informações no modelo.
 
 ## Inserir Campos Dinâmicos em uma Linha de Assunto {#insert-dynamic-fields-in-a-subject-line}
 
-Basta copiá-los e colá-los manualmente no campo de assunto de um email, tomando cuidado para garantir que você tenha a formatação adequada.
+Copie e cole os campos dinâmicos no campo de assunto do email, garantindo que sua formatação esteja correta.
